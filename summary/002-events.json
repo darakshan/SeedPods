@@ -1,32 +1,16 @@
 {
-  "narrative" : "The chapter argues that reality is constituted by events and relationships rather than self-subsistent things, tracing the dissolution of the enduring object through four independent traditions: Whitehead's process metaphysics, Kant's epistemology of the thing-in-itself, Rovelli's relational quantum mechanics, and Wittgenstein's analysis of ordinary language. The chair serves as the running example — pressing on it physically, philosophically, and linguistically yields not a bedrock substance but a stable pattern of interactions, establishing the ontological foundation that subsequent chapters build on.",
+  "narrative" : "Argues that reality is made of events and relationships rather than self-subsistent things, using a chair as the running example pressed from four directions: physics (fields and particles as excitations), Whitehead's process metaphysics and the fallacy of misplaced concreteness, Kant's thing-in-itself, Rovelli's relational quantum mechanics, and Wittgenstein's dissolution of fixed essences in ordinary language. This establishes the ontological foundation for the rest of the work, setting up the inside\/outside distinction, the self as pattern, and the field as medium developed in later chapters.",
   "schema" : 1,
   "subject" : "002-events.md",
-  "subject-sha" : "sha256:5c1a261baad898f8ce6a08ba23e6508afe9d5f6a74c62f922100f5bf112b3206",
+  "subject-sha" : "sha256:9dd816fa1434d9c0da51f34c977cd0bf96d478683a316453ae1167d2d0e3f90e",
   "terms" : [
     {
-      "canonical" : "Whitehead",
-      "weight" : 1
-    },
-    {
-      "canonical" : "Rovelli",
-      "weight" : 0.9
-    },
-    {
-      "canonical" : "Wittgenstein",
-      "weight" : 0.8
-    },
-    {
-      "canonical" : "Kant",
-      "weight" : 0.8
-    },
-    {
       "canonical" : "prehension",
-      "weight" : 0.7
+      "weight" : 0.5
     },
     {
       "canonical" : "Ding an sich",
-      "weight" : 0.5
+      "weight" : 0.4
     }
   ],
   "themes" : [
@@ -37,5 +21,5 @@
     "substance",
     "convergence"
   ],
-  "updated-at" : "2026-06-23T19:06:30Z"
+  "updated-at" : "2026-10-07T11:35:55Z"
 }

@@ -1,29 +1,16 @@
 {
-  "narrative" : "Introduces the Baldwin effect as the mechanism by which learned behaviors become genetically assimilated across generations without Lamarckian inheritance, framing it as selection pressure that progressively narrows developmental starting points toward useful solutions. The chapter connects this to the book's broader argument that evolution, development, learning, and thought are the same fundamental algorithm — variation and selection — operating at different timescales.",
+  "narrative" : "Introduces the Baldwin effect, James Mark Baldwin's 1896 mechanism by which traits learned within a lifetime become genetically assimilated across generations, not through Lamarckian inheritance but through selection progressively narrowing the developmental starting point toward the learned solution until it appears innate. The chapter ties this into the book's recurring claim that evolution, development, learning, and thought are the same variation-and-selection algorithm operating at different timescales, each nested level feeding the ones above and below it.",
   "schema" : 1,
   "subject" : "045-baldwin.md",
-  "subject-sha" : "sha256:4662a203d21520490def2677818f0c978acd87619e816fcd212bff1742b458db",
+  "subject-sha" : "sha256:73ab23e8bf2b8b8d604d419b2afe4f0ea027a66413b6a774f071eca0beea3021",
   "terms" : [
     {
-      "aliases" : [
-
-      ],
-      "canonical" : "Baldwin effect",
-      "weight" : 1
-    },
-    {
-      "aliases" : [
-
-      ],
-      "canonical" : "Waddington",
+      "canonical" : "Lamarckian",
       "weight" : 0.4
     },
     {
-      "aliases" : [
-
-      ],
-      "canonical" : "Lamarckian",
-      "weight" : 0.5
+      "canonical" : "Waddington",
+      "weight" : 0.3
     }
   ],
   "themes" : [
@@ -33,5 +20,5 @@
     "timescales",
     "mechanism"
   ],
-  "updated-at" : "2026-06-20T21:03:37Z"
+  "updated-at" : "2026-10-05T11:14:27Z"
 }

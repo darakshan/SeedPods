@@ -2,7 +2,7 @@
   "narrative" : "Whitehead's God performs two metaphysical roles: as the ground of possibility, making eternal objects available for occasions to select from, and as the initial aim, the lure drawing each occasion toward greater complexity and depth. Mapped onto dynamical systems language, God functions simultaneously as initial condition and attractor — the universe is not wandering but drawn. Teilhard's Omega Point is introduced as the cosmic-scale destination that completes Whitehead's mechanism of the lure operating at every occasion.",
   "schema" : 1,
   "subject" : "066-cosmicattractor.md",
-  "subject-sha" : "sha256:46018057a00727532c65c98ca9ee5d4b86bd169217993d35c516e82103403452",
+  "subject-sha" : "sha256:9d29913fb2ffe8274e0f4af5a427f62c0f9c931d7badcb25ee9d879af9b51d11",
   "terms" : [
     {
       "canonical" : "Omega Point",
@@ -21,5 +21,5 @@
     "whitehead",
     "teilhard"
   ],
-  "updated-at" : "2026-06-23T19:11:06Z"
+  "updated-at" : "2026-10-05T09:01:35Z"
 }

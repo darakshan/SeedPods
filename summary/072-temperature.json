@@ -2,7 +2,7 @@
   "narrative" : "A wide-ranging meditation on temperature as a concept that unifies physics, biology, lived metaphor, and artificial intelligence — from caloric theory and superconductivity to the literal heat of data centers and the figurative temperature dial inside generative models that engineers had to deliberately reintroduce to restore surprise and creativity to pure optimization.",
   "schema" : 1,
   "subject" : "072-temperature.md",
-  "subject-sha" : "sha256:1e6646955b77ebfc1885b3eb07ab6e5685f2abcfffd2ba8d52c425fb9adac1d5",
+  "subject-sha" : "sha256:15bf5df85d3bf58098072160a1e04232a23b7e0948f47eb48f3a145e4c598fc3",
   "terms" : [
     {
       "canonical" : "caloric",
@@ -25,5 +25,5 @@
     "perception",
     "creativity"
   ],
-  "updated-at" : "2026-06-20T21:15:08Z"
+  "updated-at" : "2026-10-04T11:50:00Z"
 }

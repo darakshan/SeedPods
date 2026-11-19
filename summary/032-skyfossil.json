@@ -2,26 +2,17 @@
   "narrative" : "Reframes the night sky as a fossil record of directed cosmic evolution: looking outward is looking backward in time through a process aimed at self-awareness, with Many Worlds quantum branching extending Teilhard de Chardin's Omega Point concept into a multi-threaded convergence across all branches of Hilbert space. The chapter draws the arc from Big Bang structure formation through biology and neural networks to a single observer looking up and recognizing themselves in the universe.",
   "schema" : 1,
   "subject" : "032-skyfossil.md",
-  "subject-sha" : "sha256:e95fa6e7a07b30b285c766ba96074642d5670208196d6d8f2f0fd1ecacc55b22",
+  "subject-sha" : "sha256:656be60652b1fe3f5d62fda23789e0b0fdf0806b118df8e08b97e0af6726b8b2",
   "terms" : [
     {
-      "aliases" : [
-
-      ],
       "canonical" : "Hilbert space",
       "weight" : 0.5
     },
     {
-      "aliases" : [
-
-      ],
       "canonical" : "Teilhard de Chardin",
       "weight" : 0.7
     },
     {
-      "aliases" : [
-
-      ],
       "canonical" : "Whitehead",
       "weight" : 0.4
     }
@@ -34,5 +25,5 @@
     "many worlds",
     "teilhard"
   ],
-  "updated-at" : "2026-06-20T21:01:41Z"
+  "updated-at" : "2026-10-06T09:37:41Z"
 }

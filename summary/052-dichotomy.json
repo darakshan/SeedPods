@@ -2,7 +2,7 @@
   "narrative" : "Argues that the debate over whether consciousness is discrete or continuous is a false dichotomy, drawing on quantum field theory as a model: just as an electron is neither particle nor wave but a discrete excitation of a continuous field, Whitehead's actual occasions can be understood as excitations of a continuous experiential field, making his process philosophy more coherent rather than less.",
   "schema" : 1,
   "subject" : "052-dichotomy.md",
-  "subject-sha" : "sha256:f68e29ff9579f0b258590f3d94827dc22c9db0ccbd52cb9ee05364fd4fa0d1e1",
+  "subject-sha" : "sha256:960f2e63f0afd35e65e2af6d312b90a6c3d41eef4f5d0fba4edb02c88c201bef",
   "terms" : [
     {
       "canonical" : "Cantor's dust",
@@ -17,5 +17,5 @@
     "process philosophy",
     "panpsychism"
   ],
-  "updated-at" : "2026-06-23T19:22:41Z"
+  "updated-at" : "2026-10-05T10:23:22Z"
 }

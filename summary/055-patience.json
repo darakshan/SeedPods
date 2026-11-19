@@ -1,28 +1,12 @@
 {
-  "narrative" : "Reframes patience as the inside view of randomness filtered by selective memory — the ratchet that keeps almost all gains while losing almost none permanently. Moving from Leo Spiegel's CEO boulder-rolling image through evolutionary biology to Whitehead's lure and Teilhard's Omega Point, the chapter argues that the universe's filter is exactly patient: it accepts only what holds, waits as long as needed, and accumulates structures capable of reflection — culminating in the claim that love is what patience builds toward when two reflectors complex enough to notice meet each other.",
+  "narrative" : "Reframes patience as the inside view of randomness filtered by selective memory — a ratchet that loses almost all of each gain but not quite all, so residue accumulates across trials. Moving from Leo Spiegel's CEO boulder-rolling image through evolutionary biology to Whitehead's lure and Teilhard's Omega Point, the chapter argues the universe's filter is exactly patient, accepting only what holds and accumulating structures capable of reflection, culminating in the claim that love is what patience builds toward when two such reflectors meet.",
   "schema" : 1,
   "subject" : "055-patience.md",
-  "subject-sha" : "sha256:2bddf8df49f1e1ff45a7d8300749cf3a9245603e6642eb6d9ecbeca6c0504ce5",
+  "subject-sha" : "sha256:7f0cd1c27d31530b0ecf2dad622d22ec109e582be55a8f38e1336b6ae4d231fb",
   "terms" : [
     {
       "canonical" : "Leo Spiegel",
       "weight" : 0.8
-    },
-    {
-      "canonical" : "Alfred North Whitehead",
-      "weight" : 0.6
-    },
-    {
-      "canonical" : "Teilhard de Chardin",
-      "weight" : 0.6
-    },
-    {
-      "canonical" : "Omega Point",
-      "weight" : 0.7
-    },
-    {
-      "canonical" : "Stuart Kauffman",
-      "weight" : 0.5
     }
   ],
   "themes" : [
@@ -33,5 +17,5 @@
     "randomness",
     "reflection"
   ],
-  "updated-at" : "2026-07-19T08:45:26Z"
+  "updated-at" : "2026-10-05T09:22:03Z"
 }

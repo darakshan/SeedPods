@@ -2,7 +2,7 @@
   "narrative" : "Proposes that galaxies and neural network weight matrices are structural homologs — both are regions of information space where organization has produced self-referential complexity — and speculates that both instantiate Whitehead's creative advance, the same underlying process operating at radically different scales. The chapter develops this analogy through holographic boundary theory and draws on Whitehead and Teilhard de Chardin to frame it cosmologically.",
   "schema" : 1,
   "subject" : "058-galacticnets.md",
-  "subject-sha" : "sha256:70ea3224dcfa43b985be3c38f345f71ec123c42be869d92b23007ada7a90a202",
+  "subject-sha" : "sha256:76cf3fd927f05df9fc6dfb0259b60ab5b24879de88041e6cc09d7aab8fa47a55",
   "terms" : [
     {
       "canonical" : "Teilhard de Chardin",
@@ -21,5 +21,5 @@
     "self-reference",
     "scale invariance"
   ],
-  "updated-at" : "2026-06-23T19:18:05Z"
+  "updated-at" : "2026-10-05T09:52:43Z"
 }

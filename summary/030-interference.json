@@ -1,29 +1,12 @@
 {
-  "narrative" : "Explores interference as a single phenomenon appearing at multiple scales — musical consonance, the double-slit diffraction pattern, and neural electromagnetic activity — asking whether harmony, quantum wave behavior, and thought are genuinely identical in kind or merely share a formal mathematical description. The chapter presents the structural parallel and leaves the deeper question open, noting that the formal identity alone is striking.",
+  "narrative" : "Proposes that musical consonance, the double-slit interference pattern, and neural electromagnetic activity may all be instances of the same underlying wave phenomenon at different scales, with the brain's millions of neurons continuously disturbing the field producing interference patterns that could constitute thought itself. The chapter lays out the structural parallel across these three domains and explicitly leaves open whether this is deep identity or mere formal analogy, situating the double slit as a controlled middle case between a single impulse and total thermal chaos.",
   "schema" : 1,
   "subject" : "030-interference.md",
-  "subject-sha" : "sha256:80bfff6194d060e9ac75667060370089d4f167cd246e09c27b2b006ef89eb9af",
+  "subject-sha" : "sha256:96735e7b409e9c6aef91bc8c1ad07cf4dfa9b3b6b6c7ecfc2b67f0fe201e095c",
   "terms" : [
     {
-      "aliases" : [
-
-      ],
-      "canonical" : "double-slit experiment",
-      "weight" : 1
-    },
-    {
-      "aliases" : [
-
-      ],
       "canonical" : "Thomas Young",
-      "weight" : 0.4
-    },
-    {
-      "aliases" : [
-
-      ],
-      "canonical" : "Maxwell field",
-      "weight" : 0.4
+      "weight" : 0.3
     }
   ],
   "themes" : [
@@ -34,5 +17,5 @@
     "analogy vs identity",
     "scale"
   ],
-  "updated-at" : "2026-06-20T21:00:16Z"
+  "updated-at" : "2026-10-06T09:17:12Z"
 }

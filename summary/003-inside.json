@@ -2,7 +2,7 @@
   "narrative" : "Starting from the mundane certainty that rocks and raindrops have no inner life, the chapter traces the inability to locate exactly where experience switches off as evidence that the question may be malformed. Drawing on Whitehead's process philosophy, it argues that experience goes all the way down — scaled almost beyond recognition at the level of atoms but never absent — dissolving the hard problem of consciousness rather than solving it, and extending the same question to AI systems.",
   "schema" : 1,
   "subject" : "003-inside.md",
-  "subject-sha" : "sha256:a5c37373141be933c83bf1263d15ae0654d9ae8e2353f80329be9bc87a083980",
+  "subject-sha" : "sha256:baf4d80d335018d144f453af7153a27649221f99b046500eef1d8e9e8a51d97f",
   "terms" : [
     {
       "canonical" : "Alfred North Whitehead",
@@ -33,5 +33,5 @@
     "process philosophy",
     "AI"
   ],
-  "updated-at" : "2026-06-25T10:39:27Z"
+  "updated-at" : "2026-10-07T11:46:09Z"
 }

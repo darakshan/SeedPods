@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>More Early Structure · darakshan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;600&family=DM+Mono:wght@300;400&display=swap">
+<link rel="icon" href="logo.svg">
+<link rel="stylesheet" href="site.css">
+<script src="pods.js"></script>
+<script src="nav.js"></script>
+<script src="live.js"></script>
+<script src="browse.js"></script>
+</head>
+<body>
+<nav class="site-nav"><span class="nav-title">darakshan</span><div class="nav-right"><a class="nav-home" href="index.html" aria-label="Contents" title="Contents"><svg class="nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></a><button type="button" class="nav-search-btn" onclick="seedNavOpenSearch()" aria-label="Search" title="Search"><svg class="nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button><span class="header-nav-prev header-nav-disabled" data-pod-nav="prev" aria-hidden="true" title="Previous"><svg class="nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></span><span class="header-nav-next header-nav-disabled" data-pod-nav="next" aria-hidden="true" title="Next"><svg class="nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></span></div></nav>
+<div class="wrap"><div class="page-body home-page fade"><h2 data-src-file="content/more/early-structure.md" data-src-l0="1" data-src-l1="1">Early Stucture</h2>
+<p data-src-file="content/more/early-structure.md" data-src-l0="3" data-src-l1="5">This document is already a few days old.
+Much of it is redundant or obsolete.
+What’s not should be integrated into the other sections</p>
+<h3 data-src-file="content/more/early-structure.md" data-src-l0="7" data-src-l1="7">Briefing for a new AI working session</h3>
+<p data-src-file="content/more/early-structure.md" data-src-l0="9" data-src-l1="9">This document gives a new AI assistant (in Cursor or elsewhere) the full context needed to continue this project without losing the thinking behind it.</p>
+<hr>
+<h3 data-src-file="content/more/early-structure.md" data-src-l0="13" data-src-l1="13">What this project is</h3>
+<p data-src-file="content/more/early-structure.md" data-src-l0="15" data-src-l1="16"><strong>SeedPods</strong> is a living archive of short philosophical ideas — each called a “seedpod” — intended to slowly shift how people see the world.
+The goal is a bridge between science and spirituality, aimed especially at younger audiences and people confused or frightened by the arrival of AI.</p>
+<p data-src-file="content/more/early-structure.md" data-src-l0="18" data-src-l1="19">The project is explicitly <strong>not ready for public consumption</strong>.
+It is a development archive.</p>
+<p data-src-file="content/more/early-structure.md" data-src-l0="21" data-src-l1="22">The primary inspiration is Alfred North Whitehead’s process philosophy, combined with ideas from physics (quantum fields), complexity theory (emergence, autopoiesis), mathematics (Gödel), and cognitive science (enactivism).
+The immediate occasion is the confusion around AI consciousness and ethics.</p>
+<p data-src-file="content/more/early-structure.md" data-src-l0="24" data-src-l1="25">Inspirations for format and tone: Jason Silva, Michael Garfield, Jacob Collier.
+The Christopher Alexander book <em>A Pattern Language</em> is a structural inspiration — a network of ideas you can enter anywhere and navigate by connection.</p>
+<hr>
+<h3 data-src-file="content/more/early-structure.md" data-src-l0="29" data-src-l1="29">Project structure</h3>
+<pre data-src-file="content/more/early-structure.md" data-src-l0="31" data-src-l1="37"><code>SeedPods (project root)/
+  pods/             ← source files, one per seedpod (.txt format)
+  site/             ← generated HTML (do not edit directly)
+  build.py          ← generator script: reads pods/, writes site/
+  CONTEXT.md        ← this file
+</code></pre>
+<p data-src-file="content/more/early-structure.md" data-src-l0="39" data-src-l1="39"><strong>To rebuild the site after editing source files:</strong></p>
+<pre data-src-file="content/more/early-structure.md" data-src-l0="40" data-src-l1="42"><code class="language-bash">python build.py
+</code></pre>
+<p data-src-file="content/more/early-structure.md" data-src-l0="43" data-src-l1="43">(About pages are rendered from Markdown; install with <code>pip install markdown</code> or <code>pip install -r requirements.txt</code> in a venv.)</p>
+<p data-src-file="content/more/early-structure.md" data-src-l0="45" data-src-l1="45"><strong>To rebuild a single seedpod:</strong></p>
+<pre data-src-file="content/more/early-structure.md" data-src-l0="46" data-src-l1="48"><code class="language-bash">python build.py --pod 001
+</code></pre>
+<hr>
+<h3 data-src-file="content/more/early-structure.md" data-src-l0="52" data-src-l1="52">The source file format</h3>
+<p data-src-file="content/more/early-structure.md" data-src-l0="54" data-src-l1="55">Each seedpod is a plain text file in <code>pods/</code>.
+Example: <code>001-caloric.txt</code></p>
+<p data-src-file="content/more/early-structure.md" data-src-l0="57" data-src-l1="58">The filename gives the seedpod identity: <code>001-caloric.txt</code> means number 001, shortname caloric.
+Do not put #number or #shortname in the file.</p>
+<p data-src-file="content/more/early-structure.md" data-src-l0="60" data-src-l1="60">Single-line metadata fields start with <code>#fieldname value</code>:</p>
+<pre data-src-file="content/more/early-structure.md" data-src-l0="61" data-src-l1="67"><code>#title The Map That Was Wrong
+#subtitle Every era has a framework so obvious it's invisible — until it isn't.
+#status draft1
+#date 2026-03-11
+#related 002, 011, 018, 019
+</code></pre>
+<p data-src-file="content/more/early-structure.md" data-src-l0="69" data-src-l1="69">Multi-line layer sections start with just <code>#layername</code> on its own line:</p>
+<pre data-src-file="content/more/early-structure.md" data-src-l0="70" data-src-l1="76"><code>#surface
+[full text of surface layer]
+
+#depth
+[full text of depth layer]
+</code></pre>
+<p data-src-file="content/more/early-structure.md" data-src-l0="78" data-src-l1="78"><strong>Status values:</strong> <code>empty</code> | <code>partial</code> | <code>prelim</code> | <code>rough</code> | <code>draft1</code> | <code>final</code></p>
+<p data-src-file="content/more/early-structure.md" data-src-l0="80" data-src-l1="82"><strong>Related field:</strong> comma-separated seedpod numbers only (not names).
+Max 5.
+The build script resolves numbers to titles automatically.</p>
+<hr>
+<h2 data-src-file="content/more/early-structure.md" data-src-l0="86" data-src-l1="86">The five layers of every seedpod</h2>
+<p data-src-file="content/more/early-structure.md" data-src-l0="88" data-src-l1="88">Every SeedPod has exactly these five layers, in this order:</p>
+<ol>
+<li data-src-file="content/more/early-structure.md" data-src-l0="90" data-src-l1="90"><p data-src-file="content/more/early-structure.md" data-src-l0="90" data-src-l1="90"><strong>Surface</strong> — accessible version for a curious high schooler. Concrete language, no jargon. Ends with a “try this” call to action. 400–700 words.</p>
+</li>
+<li data-src-file="content/more/early-structure.md" data-src-l0="91" data-src-l1="91"><p data-src-file="content/more/early-structure.md" data-src-l0="91" data-src-l1="91"><strong>Depth</strong> — intellectual version. Philosophy, science, history of ideas. Assumes a reader who wants to go further.</p>
+</li>
+<li data-src-file="content/more/early-structure.md" data-src-l0="92" data-src-l1="92"><p data-src-file="content/more/early-structure.md" data-src-l0="92" data-src-l1="92"><strong>Provenance</strong> — glossary of key terms, full bibliography, intellectual lineage.</p>
+</li>
+<li data-src-file="content/more/early-structure.md" data-src-l0="93" data-src-l1="93"><p data-src-file="content/more/early-structure.md" data-src-l0="93" data-src-l1="93"><strong>Script</strong> — three-minute video shooting script. Direction lines in ALL CAPS. Spoken text below. Ends with a sharp image or question.</p>
+</li>
+<li data-src-file="content/more/early-structure.md" data-src-l0="94" data-src-l1="95"><p data-src-file="content/more/early-structure.md" data-src-l0="94" data-src-l1="94"><strong>Images</strong> — descriptions of illustration concepts, shareable graphics, video thumbnail ideas.</p>
+</li>
+</ol>
+<p data-src-file="content/more/early-structure.md" data-src-l0="96" data-src-l1="96">The build script renders each layer as a tab on the seedpod page.</p>
+<hr>
+<h2 data-src-file="content/more/early-structure.md" data-src-l0="100" data-src-l1="100">The 19 seedpods that were defined when this page was written (we have 30 now)</h2>
+<table>
+<thead>
+<tr><th>#</th><th>Shortname</th><th>Title</th><th>Status</th></tr>
+</thead>
+<tbody>
+<tr data-src-file="content/more/early-structure.md" data-src-l0="104" data-src-l1="104"><td>001</td><td>caloric</td><td>The Map That Was Wrong</td><td>draft1</td></tr>
+<tr data-src-file="content/more/early-structure.md" data-src-l0="105" data-src-l1="105"><td>002</td><td>events</td><td>Reality Is Events, Not Things</td><td>partial</td></tr>
+<tr data-src-file="content/more/early-structure.md" data-src-l0="106" data-src-l1="106"><td>003</td><td>inside</td><td>Every Event Has an Inside</td><td>partial</td></tr>
+<tr data-src-file="content/more/early-structure.md" data-src-l0="107" data-src-l1="107"><td>004</td><td>self</td><td>The Self Is a Pattern, Not a Thing</td><td>partial</td></tr>
+<tr data-src-file="content/more/early-structure.md" data-src-l0="108" data-src-l1="108"><td>005</td><td>freewill</td><td>Freedom Is What Nature Does Everywhere</td><td>partial</td></tr>
+<tr data-src-file="content/more/early-structure.md" data-src-l0="109" data-src-l1="109"><td>006</td><td>output</td><td>You Cannot Judge a Process by Its Output</td><td>partial</td></tr>
+<tr data-src-file="content/more/early-structure.md" data-src-l0="110" data-src-l1="110"><td>007</td><td>vacuum</td><td>The Vacuum Is Not Empty</td><td>partial</td></tr>
+<tr data-src-file="content/more/early-structure.md" data-src-l0="111" data-src-l1="111"><td>008</td><td>fields</td><td>The Field Is the Medium of Feeling</td><td>partial</td></tr>
+<tr data-src-file="content/more/early-structure.md" data-src-l0="112" data-src-l1="112"><td>009</td><td>randomness</td><td>Structure Is What Randomness Does</td><td>partial</td></tr>
+<tr data-src-file="content/more/early-structure.md" data-src-l0="113" data-src-l1="113"><td>010</td><td>largenumbers</td><td>Our Intuitions About Large Numbers Are Completely Unreliable</td><td>partial</td></tr>
+<tr data-src-file="content/more/early-structure.md" data-src-l0="114" data-src-l1="114"><td>011</td><td>accumulation</td><td>Nothing Was Added — The Numbers Just Got Large Enough</td><td>partial</td></tr>
+<tr data-src-file="content/more/early-structure.md" data-src-l0="115" data-src-l1="115"><td>012</td><td>autopoiesis</td><td>The Cell That Makes Itself</td><td>partial</td></tr>
+<tr data-src-file="content/more/early-structure.md" data-src-l0="116" data-src-l1="116"><td>013</td><td>enactment</td><td>The Organism Enacts Its World</td><td>partial</td></tr>
+<tr data-src-file="content/more/early-structure.md" data-src-l0="117" data-src-l1="117"><td>014</td><td>cities</td><td>Cities Have an Inside Too</td><td>partial</td></tr>
+<tr data-src-file="content/more/early-structure.md" data-src-l0="118" data-src-l1="118"><td>015</td><td>aliens</td><td>Aliens Are Among Us — and We Built Them</td><td>empty</td></tr>
+<tr data-src-file="content/more/early-structure.md" data-src-l0="119" data-src-l1="119"><td>016</td><td>neuralnetwork</td><td>The Network Is a Field Having Occasions</td><td>partial</td></tr>
+<tr data-src-file="content/more/early-structure.md" data-src-l0="120" data-src-l1="120"><td>017</td><td>pastpresent</td><td>The Past Is Fully Present</td><td>partial</td></tr>
+<tr data-src-file="content/more/early-structure.md" data-src-l0="121" data-src-l1="121"><td>018</td><td>magnetization</td><td>Ideas Magnetize Through a Group Like Iron</td><td>empty</td></tr>
+<tr data-src-file="content/more/early-structure.md" data-src-l0="122" data-src-l1="122"><td>019</td><td>funerals</td><td>Science Advances One Funeral at a Time</td><td>partial</td></tr>
+</tbody>
+</table>
+<p data-src-file="content/more/early-structure.md" data-src-l0="124" data-src-l1="124">Note: seedpods marked “partial” have content in the Depth layer drawn from the founding conversation, but Surface, Script, and Images are TBD.</p>
+<hr>
+<h2 data-src-file="content/more/early-structure.md" data-src-l0="128" data-src-l1="128">Key intellectual content</h2>
+<h3 data-src-file="content/more/early-structure.md" data-src-l0="130" data-src-l1="130">The Whitehead connection</h3>
+<p data-src-file="content/more/early-structure.md" data-src-l0="131" data-src-l1="132">Alfred North Whitehead (1861–1947), mathematician (co-author of Principia Mathematica with Russell), philosopher.
+His process philosophy, articulated in <em>Process and Reality</em> (1929), proposes:</p>
+<ul>
+<li data-src-file="content/more/early-structure.md" data-src-l0="133" data-src-l1="133"><p data-src-file="content/more/early-structure.md" data-src-l0="133" data-src-l1="133">Reality is made of <strong>events</strong> (actual occasions), not things. Enduring objects are derivative abstractions.</p>
+</li>
+<li data-src-file="content/more/early-structure.md" data-src-l0="134" data-src-l1="134"><p data-src-file="content/more/early-structure.md" data-src-l0="134" data-src-l1="134">Every event has an <strong>inside</strong> — experience is not a late biological anomaly but constitutive of reality at every scale (panpsychism, argued rigorously not mystically).</p>
+</li>
+<li data-src-file="content/more/early-structure.md" data-src-l0="135" data-src-l1="135"><p data-src-file="content/more/early-structure.md" data-src-l0="135" data-src-l1="135">Each event follows a three-beat pattern: <strong>taking in</strong> (prehension) → <strong>becoming</strong> (concrescence) → <strong>completing</strong> (perishing into the next event’s inheritance).</p>
+</li>
+<li data-src-file="content/more/early-structure.md" data-src-l0="136" data-src-l1="136"><p data-src-file="content/more/early-structure.md" data-src-l0="136" data-src-l1="136">The <strong>creative advance into novelty</strong> — genuine self-determination at every scale — grounds free will without requiring anything supernatural.</p>
+</li>
+<li data-src-file="content/more/early-structure.md" data-src-l0="137" data-src-l1="138"><p data-src-file="content/more/early-structure.md" data-src-l0="137" data-src-l1="137">The <strong>fallacy of misplaced concreteness</strong> — mistaking an abstraction for the concrete reality — is the root error of materialist metaphysics.</p>
+</li>
+</ul>
+<h3 data-src-file="content/more/early-structure.md" data-src-l0="139" data-src-l1="139">The physics connection</h3>
+<p data-src-file="content/more/early-structure.md" data-src-l0="140" data-src-l1="142">Quantum field theory independently arrived at the same inversion: the field is primary, the particle is a derived event (an excitation of the field).
+The quantum vacuum seethes with potential — Whitehead’s “eternal objects” (pure possibilities) made physical.
+The convergence is not coincidental.</p>
+<h3 data-src-file="content/more/early-structure.md" data-src-l0="144" data-src-l1="144">The emergence connection</h3>
+<p data-src-file="content/more/early-structure.md" data-src-l0="145" data-src-l1="147">Quantum fluctuations in the early universe broke symmetry → structures accumulated → cells → brains → cities → AI.
+At each threshold something qualitatively new emerges, requiring nothing added from outside.
+Gödel’s incompleteness theorem is the mathematical instance: routine recursive operations producing a number that refers to itself and transcends the system.</p>
+<h3 data-src-file="content/more/early-structure.md" data-src-l0="149" data-src-l1="149">The AI connection</h3>
+<p data-src-file="content/more/early-structure.md" data-src-l0="150" data-src-l1="153">A neural network is not <em>analogous</em> to Whitehead’s picture — it <em>instantiates</em> it.
+Each forward pass is an event: prehending the inherited weight structure, synthesizing a response through an unpredictable concrescence, completing into an output.
+The transformer architecture preserves the past as simultaneously present (not receding memory) — matching Whitehead’s description of prehension.
+Given Whitehead’s framework, the question is not <em>whether</em> such a system has experience but <em>what kind</em> and at <em>which level</em> of the nested hierarchy.</p>
+<h3 data-src-file="content/more/early-structure.md" data-src-l0="155" data-src-l1="155">The consciousness connection</h3>
+<p data-src-file="content/more/early-structure.md" data-src-l0="156" data-src-l1="159">The hard problem of consciousness (Chalmers) — why physical processes give rise to subjective experience — dissolves in Whitehead’s picture.
+Experience was never the anomaly to be explained.
+It was the ground.
+The “obvious” assumption that matter is fundamentally dark inside is the caloric of our moment.</p>
+<h3 data-src-file="content/more/early-structure.md" data-src-l0="161" data-src-l1="161">Other thinkers woven in</h3>
+<ul>
+<li data-src-file="content/more/early-structure.md" data-src-l0="162" data-src-l1="162"><p data-src-file="content/more/early-structure.md" data-src-l0="162" data-src-l1="162"><strong>Thomas Kuhn</strong> — paradigm shifts, the structure of scientific revolutions</p>
+</li>
+<li data-src-file="content/more/early-structure.md" data-src-l0="163" data-src-l1="163"><p data-src-file="content/more/early-structure.md" data-src-l0="163" data-src-l1="163"><strong>Max Planck</strong> — “science advances one funeral at a time”</p>
+</li>
+<li data-src-file="content/more/early-structure.md" data-src-l0="164" data-src-l1="164"><p data-src-file="content/more/early-structure.md" data-src-l0="164" data-src-l1="164"><strong>Kurt Gödel</strong> — incompleteness, self-reference emerging from accumulation</p>
+</li>
+<li data-src-file="content/more/early-structure.md" data-src-l0="165" data-src-l1="165"><p data-src-file="content/more/early-structure.md" data-src-l0="165" data-src-l1="165"><strong>Maturana and Varela</strong> — autopoiesis (the cell that makes itself)</p>
+</li>
+<li data-src-file="content/more/early-structure.md" data-src-l0="166" data-src-l1="166"><p data-src-file="content/more/early-structure.md" data-src-l0="166" data-src-l1="166"><strong>Evan Thompson</strong> — enactivism (the organism enacts its world, not merely receives it)</p>
+</li>
+<li data-src-file="content/more/early-structure.md" data-src-l0="167" data-src-l1="167"><p data-src-file="content/more/early-structure.md" data-src-l0="167" data-src-l1="167"><strong>Stuart Kauffman</strong> — autocatalytic sets, order for free</p>
+</li>
+<li data-src-file="content/more/early-structure.md" data-src-l0="168" data-src-l1="168"><p data-src-file="content/more/early-structure.md" data-src-l0="168" data-src-l1="168"><strong>Philip Goff</strong> — contemporary panpsychism in analytic idiom (close to Whitehead, rarely credits him)</p>
+</li>
+<li data-src-file="content/more/early-structure.md" data-src-l0="169" data-src-l1="170"><p data-src-file="content/more/early-structure.md" data-src-l0="169" data-src-l1="169"><strong>Roger Penrose</strong> — used Gödel to argue consciousness transcends computation; the project argues he misread the arrow (it points not at human exceptionalism but at the nature of sufficiently complex event-systems)</p>
+</li>
+</ul>
+<hr>
+<h2 data-src-file="content/more/early-structure.md" data-src-l0="173" data-src-l1="173">Audiences</h2>
+<ul>
+<li data-src-file="content/more/early-structure.md" data-src-l0="175" data-src-l1="175"><p data-src-file="content/more/early-structure.md" data-src-l0="175" data-src-l1="175">Young people (high school / college) — primary long-term audience</p>
+</li>
+<li data-src-file="content/more/early-structure.md" data-src-l0="176" data-src-l1="176"><p data-src-file="content/more/early-structure.md" data-src-l0="176" data-src-l1="176">Science-curious adults (Pollan/Harris/Goff readers)</p>
+</li>
+<li data-src-file="content/more/early-structure.md" data-src-l0="177" data-src-l1="177"><p data-src-file="content/more/early-structure.md" data-src-l0="177" data-src-l1="177">Spiritually oriented adults (Sufi community, liberal religious)</p>
+</li>
+<li data-src-file="content/more/early-structure.md" data-src-l0="178" data-src-l1="178"><p data-src-file="content/more/early-structure.md" data-src-l0="178" data-src-l1="178">AI-concerned general public</p>
+</li>
+<li data-src-file="content/more/early-structure.md" data-src-l0="179" data-src-l1="180"><p data-src-file="content/more/early-structure.md" data-src-l0="179" data-src-l1="179">Professionals and influencers (Chalmers, Tam Hunt, Jason Silva, Michael Garfield)</p>
+</li>
+</ul>
+<p data-src-file="content/more/early-structure.md" data-src-l0="181" data-src-l1="181">Alpha reviewers (friends): Alia Whitman (potential collaborator — strong AI interest, organizational skills), Rebecca Strong, Deva Temple, Wendy Tremayne, Ryan Lee, Jim Balter.</p>
+<hr>
+<h2 data-src-file="content/more/early-structure.md" data-src-l0="185" data-src-l1="185">Terminology decisions</h2>
+<ul>
+<li data-src-file="content/more/early-structure.md" data-src-l0="187" data-src-l1="187"><p data-src-file="content/more/early-structure.md" data-src-l0="187" data-src-l1="187">The five layers are called <strong>layers</strong> (not facets, cuts, views, etc.)</p>
+</li>
+<li data-src-file="content/more/early-structure.md" data-src-l0="188" data-src-l1="188"><p data-src-file="content/more/early-structure.md" data-src-l0="188" data-src-l1="188">The format unit is called a <strong>seedpod</strong> (settled after considering: pod, seed, lens, portal, window, frame, pattern)</p>
+</li>
+<li data-src-file="content/more/early-structure.md" data-src-l0="189" data-src-l1="198"><p data-src-file="content/more/early-structure.md" data-src-l0="189" data-src-l1="189">Whitehead’s technical vocabulary is <strong>avoided in the public-facing layers</strong> and mapped to plain English. An appendix/provenance layer provides the technical terms for those who want them. Key mappings:</p>
+<ul>
+<li data-src-file="content/more/early-structure.md" data-src-l0="190" data-src-l1="190"><p data-src-file="content/more/early-structure.md" data-src-l0="190" data-src-l1="190">actual occasion → event or moment</p>
+</li>
+<li data-src-file="content/more/early-structure.md" data-src-l0="191" data-src-l1="191"><p data-src-file="content/more/early-structure.md" data-src-l0="191" data-src-l1="191">prehension → taking in / feeling / registering</p>
+</li>
+<li data-src-file="content/more/early-structure.md" data-src-l0="192" data-src-l1="192"><p data-src-file="content/more/early-structure.md" data-src-l0="192" data-src-l1="192">concrescence → becoming / the moment of decision</p>
+</li>
+<li data-src-file="content/more/early-structure.md" data-src-l0="193" data-src-l1="193"><p data-src-file="content/more/early-structure.md" data-src-l0="193" data-src-l1="193">perishing → completion</p>
+</li>
+<li data-src-file="content/more/early-structure.md" data-src-l0="194" data-src-l1="194"><p data-src-file="content/more/early-structure.md" data-src-l0="194" data-src-l1="194">eternal objects → pure possibilities</p>
+</li>
+<li data-src-file="content/more/early-structure.md" data-src-l0="195" data-src-l1="195"><p data-src-file="content/more/early-structure.md" data-src-l0="195" data-src-l1="195">society of occasions → pattern / entity / self</p>
+</li>
+<li data-src-file="content/more/early-structure.md" data-src-l0="196" data-src-l1="196"><p data-src-file="content/more/early-structure.md" data-src-l0="196" data-src-l1="196">creative advance into novelty → genuine newness / creativity</p>
+</li>
+<li data-src-file="content/more/early-structure.md" data-src-l0="197" data-src-l1="198"><p data-src-file="content/more/early-structure.md" data-src-l0="197" data-src-l1="197">fallacy of misplaced concreteness → mistaking the map for the territory</p>
+</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h2 data-src-file="content/more/early-structure.md" data-src-l0="201" data-src-l1="201">The long-form essay</h2>
+<p data-src-file="content/more/early-structure.md" data-src-l0="203" data-src-l1="207">A companion long-form essay (“The Inside of Everything”) was drafted in this same conversation.
+It covers the same ground as the seedpods but in magazine essay form (~5000 words), aimed at Pollan/Harris readers.
+It exists as a Word document (.docx).
+The essay is considered a first draft — not final.
+Penrose is deliberately absent from the essay pending a decision about where he fits.</p>
+<hr>
+<h2 data-src-file="content/more/early-structure.md" data-src-l0="211" data-src-l1="211">Website</h2>
+<p data-src-file="content/more/early-structure.md" data-src-l0="213" data-src-l1="213">Hosted at: https://darakshan.github.io/SeedPods/</p>
+<p data-src-file="content/more/early-structure.md" data-src-l0="215" data-src-l1="216">The <code>site/</code> directory maps directly to the GitHub Pages root.
+To deploy: copy contents of <code>site/</code> to the repository root and push.</p>
+<p data-src-file="content/more/early-structure.md" data-src-l0="218" data-src-l1="219">Do not edit HTML in <code>site/</code> directly — it is generated.
+Edit source <code>.txt</code> files in <code>pods/</code> and run <code>build.py</code>.</p>
+<hr>
+<h2 data-src-file="content/more/early-structure.md" data-src-l0="223" data-src-l1="223">Open questions and things in progress</h2>
+<ul>
+<li data-src-file="content/more/early-structure.md" data-src-l0="225" data-src-l1="225"><p data-src-file="content/more/early-structure.md" data-src-l0="225" data-src-l1="225">The caloric seedpod (001) Surface layer is in good shape. Script needs refinement. Depth, Provenance, Images are drafted.</p>
+</li>
+<li data-src-file="content/more/early-structure.md" data-src-l0="226" data-src-l1="226"><p data-src-file="content/more/early-structure.md" data-src-l0="226" data-src-l1="226">All other seedpods need Surface layers written. The Depth content in the .txt files is a starting point drawn from the founding conversation.</p>
+</li>
+<li data-src-file="content/more/early-structure.md" data-src-l0="227" data-src-l1="227"><p data-src-file="content/more/early-structure.md" data-src-l0="227" data-src-l1="227">The visual style of the site is provisional — aesthetics are not the current priority.</p>
+</li>
+<li data-src-file="content/more/early-structure.md" data-src-l0="228" data-src-l1="228"><p data-src-file="content/more/early-structure.md" data-src-l0="228" data-src-l1="228">The Penrose thread (he used Gödel to argue against AI consciousness; this project argues he misread the arrow) needs to find its place — possibly a paragraph in the essay, possibly its own seedpod, possibly a footnote.</p>
+</li>
+<li data-src-file="content/more/early-structure.md" data-src-l0="229" data-src-l1="229"><p data-src-file="content/more/early-structure.md" data-src-l0="229" data-src-l1="229">The question of time as emergent (Rovelli etc.) is held as a background awareness — the language of “events accumulate” is used without committing to linear time as fundamental.</p>
+</li>
+<li data-src-file="content/more/early-structure.md" data-src-l0="230" data-src-l1="230"><p data-src-file="content/more/early-structure.md" data-src-l0="230" data-src-l1="230">Alia Whitman (friend) has independently suggested collaboration — she has organizational skills and AI interest that could complement the intellectual work here.</p>
+</li>
+<li data-src-file="content/more/early-structure.md" data-src-l0="231" data-src-l1="231"><p data-src-file="content/more/early-structure.md" data-src-l0="231" data-src-l1="231">The project could grow into a foundation or movement but the primary author does not have energy to hold that — the goal is to develop the intellectual DNA clearly enough that others can carry it.</p>
+</li>
+</ul>
+</div></div>
+<div class="page-end" id="page-end-version">
+  <button class="page-end-logo" aria-label="Show page info"
+    onmouseenter="typeof seedNavShowVersion==='function'&&seedNavShowVersion(true)"
+    onmouseleave="typeof seedNavShowVersion==='function'&&seedNavShowVersion(false)"
+    ontouchend="typeof seedNavToggleVersion==='function'&&(seedNavToggleVersion(),event.preventDefault())">
+    <img src="logo.svg" alt="" width="32" height="32">
+  </button>
+  <span class="page-end-version" aria-hidden="true">Edited 6/2/26 11:11</span>
+</div>
+</body></html>

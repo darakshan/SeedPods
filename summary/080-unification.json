@@ -1,8 +1,8 @@
 {
-  "narrative" : "Tackles the combination problem — how micro-level experiences could ever fuse into a single unified consciousness — and argues it may be pointing in the wrong direction. Drawing on Whitehead's prehension, Tononi's integrated information, Kastrup's dissociation reversal, and the Bergson-Huxley reducing-valve metaphor, the chapter proposes that the brain is an integrator rather than a source, and that unity arises from boundary dissolution rather than assembly from parts.",
+  "narrative" : "Tackles the combination problem — how micro-level experiences could ever fuse into a single unified consciousness — and argues it may be pointing in the wrong direction. Drawing on Whitehead's prehension, Tononi's integrated information, Kastrup's dissociation reversal, and the Bergson-Huxley reducing-valve metaphor, the chapter proposes that the brain is an integrator rather than a source, and that unity arises from boundary dissolution (like mercury drops merging) rather than assembly from parts, with split-brain patients, dreams, and slips as leaks where the outshone signals show through.",
   "schema" : 1,
   "subject" : "080-unification.md",
-  "subject-sha" : "sha256:8e8aa278805629741b5f6a526d4a0c13902ece538fafe108184d4bb61da90602",
+  "subject-sha" : "sha256:2e58daf6bfd83d70072b2324dc8aa4827ee0d9711644785b15b6f8abb27a281e",
   "terms" : [
     {
       "canonical" : "Whitehead",
@@ -27,6 +27,10 @@
     {
       "canonical" : "Roger Sperry",
       "weight" : 0.5
+    },
+    {
+      "canonical" : "Aldous Huxley",
+      "weight" : 0.5
     }
   ],
   "themes" : [
@@ -37,5 +41,5 @@
     "dissociation",
     "unity"
   ],
-  "updated-at" : "2026-06-20T21:19:48Z"
+  "updated-at" : "2026-10-04T10:58:57Z"
 }

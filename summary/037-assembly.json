@@ -1,8 +1,8 @@
 {
-  "narrative" : "Presents the structural mechanism behind emergence: at each level of reality, stable combinations become the vocabulary for the next level up, so that 'more is different' because sentences crystallize into words. Three frameworks — Koestler's holons, Whitehead's societies of actual occasions, and Walker's assembly theory — are shown to be converging descriptions of the same hierarchical architecture from physics, philosophy, and biology respectively.",
+  "narrative" : "Presents the structural mechanism behind emergence: at each level of reality, stable combinations function as vocabulary whose stable sentences become the next level's words, giving a generative architecture for why 'more is different.' Three frameworks — Koestler's holons, Whitehead's societies of actual occasions, and Walker's assembly theory — are shown to be converging descriptions of this same hierarchical architecture from physics, philosophy, and biology respectively.",
   "schema" : 1,
   "subject" : "037-assembly.md",
-  "subject-sha" : "sha256:88df25275fd38b1a7670588153b7ac74d979c448dce148bfde9ddf76f8cd09ed",
+  "subject-sha" : "sha256:d0f62575163f71eae0b8565a4366029480af78c164fcf7557bcbb3a0096c3218",
   "terms" : [
     {
       "canonical" : "assembly index",
@@ -16,5 +16,5 @@
     "levels of abstraction",
     "complexity"
   ],
-  "updated-at" : "2026-06-23T19:04:09Z"
+  "updated-at" : "2026-10-06T08:36:16Z"
 }

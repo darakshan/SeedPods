@@ -1,8 +1,8 @@
 {
-  "narrative" : "Free will is reframed not as the exception to physics but as its most fundamental feature: the irreducible self-determination present at every scale where possibility resolves into actuality, not only in minds. Drawing on Whitehead's process philosophy, the chapter argues that the creative advance into novelty is the basic character of reality, dissolving the traditional free will debate by rejecting the premise that physics is deterministic and freedom is the anomaly.",
+  "narrative" : "Free will is reframed not as an exception to physics but as its most fundamental feature: the irreducible self-determination present at every scale where possibility resolves into actuality, not only in minds. Drawing on Whitehead's process philosophy, the chapter argues that the creative advance into novelty is the basic character of reality, dissolving the traditional free will debate by rejecting the premise that physics is deterministic and freedom is the anomaly.",
   "schema" : 1,
   "subject" : "005-freewill.md",
-  "subject-sha" : "sha256:1fabc7b2b78ab74ab8ebb81a82489dbdf3f73d8a44e22ba355494e03d67881b7",
+  "subject-sha" : "sha256:ff38d7d3bf407ec538cebef265e8416632798067d6d9ff10e55b12a3486228ca",
   "terms" : [
     {
       "canonical" : "Libet experiment",
@@ -17,5 +17,5 @@
     "novelty",
     "creativity"
   ],
-  "updated-at" : "2026-06-25T10:37:09Z"
+  "updated-at" : "2026-10-07T10:44:44Z"
 }

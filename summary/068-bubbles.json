@@ -2,12 +2,9 @@
   "narrative" : "Argues that the instinctive human attraction to soap bubbles is structural recognition rather than mere aesthetic pleasure: the bubble's pure surface with no hidden interior makes the holographic principle viscerally visible, and in stopping for it a child perceives, without knowing it, that her own existence has the same form.",
   "schema" : 1,
   "subject" : "068-bubbles.md",
-  "subject-sha" : "sha256:e809f408882e2a7453dfb6ffdd35a7075334a405851d6ee7bc85b98c636d73e5",
+  "subject-sha" : "sha256:dde82ccfb84b90d02d7dedba9b71dbf804c38e1b52a2abd5c8d7caf7e443dc22",
   "terms" : [
-    {
-      "canonical" : "Salamfestschrift",
-      "weight" : 0.3
-    }
+
   ],
   "themes" : [
     "holographic principle",
@@ -17,5 +14,5 @@
     "cosmology",
     "childhood"
   ],
-  "updated-at" : "2026-06-23T19:08:48Z"
+  "updated-at" : "2026-10-04T11:09:08Z"
 }

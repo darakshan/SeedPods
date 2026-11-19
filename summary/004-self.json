@@ -1,8 +1,8 @@
 {
-  "narrative" : "Three independent traditions — Hume's bundle theory, the Buddhist doctrine of anatta, and Whitehead's process metaphysics — converge on the same dissolution of the substantial self, confirmed by Parfit's thought experiments on psychological continuity. The chapter argues that the self is not a thing that has experiences but the pattern that experiencing makes, a wave that convinced itself it was water.",
+  "narrative" : "Three independent traditions — Hume's bundle theory, the Buddhist doctrine of anatta, and Whitehead's process metaphysics — converge on the same dissolution of the substantial self, reinforced by Parfit's thought experiments on psychological continuity. The chapter argues that the self is not a thing that has experiences but the pattern that experiencing makes, a wave that convinced itself it was water.",
   "schema" : 1,
   "subject" : "004-self.md",
-  "subject-sha" : "sha256:250f86db10935903a2266b266723deecb6f87dcac8c27b96573ebc60589cfb39",
+  "subject-sha" : "sha256:6b98d2bb0d6fd13623c1919275caabb9d70f3fb585b3c367e36ddf0a35bb1d43",
   "terms" : [
     {
       "canonical" : "David Hume",
@@ -18,7 +18,7 @@
     },
     {
       "canonical" : "Walpola Rahula",
-      "weight" : 0.6
+      "weight" : 0.5
     }
   ],
   "themes" : [
@@ -29,5 +29,5 @@
     "process",
     "no-self"
   ],
-  "updated-at" : "2026-06-25T10:38:18Z"
+  "updated-at" : "2026-10-07T11:56:23Z"
 }
