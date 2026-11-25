@@ -1,1 +1,37 @@
-{"terms":[]}
+{
+  "narrative" : "A dialogue with Gemini explores Whitehead's concept of appetition, the forward-reaching hunger of each occasion toward an unrealized future, tracing its roots alongside prehension from zoological metaphor through subatomic physics, quantum field theory, panpsychism, and mind-body philosophy, before scaling it up to evolution as cosmic appetition and closing with a Sufi Hadith Qudsi reading of creation as divine longing to be known.",
+  "schema" : 1,
+  "subject" : "081-appetition.md",
+  "subject-sha" : "sha256:822815f31ee53545c63e7a7cfc1ef2f89192a26f6b1824132eff36c38afba575",
+  "terms" : [
+    {
+      "canonical" : "Teilhard de Chardin",
+      "weight" : 0.6
+    },
+    {
+      "canonical" : "Henri Bergson",
+      "weight" : 0.5
+    },
+    {
+      "canonical" : "Michael Epperson",
+      "weight" : 0.3
+    },
+    {
+      "canonical" : "Henry Stapp",
+      "weight" : 0.3
+    },
+    {
+      "canonical" : "Philip Goff",
+      "weight" : 0.3
+    }
+  ],
+  "themes" : [
+    "process philosophy",
+    "whitehead",
+    "consciousness",
+    "panpsychism",
+    "evolution",
+    "quantum physics"
+  ],
+  "updated-at" : "2026-10-02T08:04:57Z"
+}

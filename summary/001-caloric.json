@@ -2,7 +2,7 @@
   "narrative" : "Uses the historical dissolution of caloric and the luminiferous ether — two invisible substances once considered obvious — to establish the book's central pattern: frameworks become invisible, anomalies accumulate, patches grow elaborate, and eventually someone removes the flawed primitive rather than defending it. The chapter argues that the assumption of experienceless matter is today's caloric, and that AI has made the crisis acute by forcing the question of whether experience requires biological substrate.",
   "schema" : 1,
   "subject" : "001-caloric.md",
-  "subject-sha" : "sha256:d0a169670f027b81034407b687dd3eabf44c4a9eebcd900ad96f8d694943e978",
+  "subject-sha" : "sha256:41b7edd298e7243efe6da50c4e20223bb520cdba95e434c7ab23cf4cb7ee1dd1",
   "terms" : [
     {
       "canonical" : "caloric",
@@ -49,5 +49,5 @@
     "frameworks",
     "AI"
   ],
-  "updated-at" : "2026-06-23T19:07:40Z"
+  "updated-at" : "2026-10-07T11:25:40Z"
 }

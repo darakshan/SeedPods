@@ -1,29 +1,16 @@
 {
-  "narrative" : "An essay on the word 'just' as a covert philosophical move — the way it smuggles in an unargued claim of sufficiency, collapsing rich experience into mechanism without explanation. Drawing on Ryle's category mistake, Whitehead's fallacy of misplaced concreteness, and Dennett's intuition pump, the chapter argues that 'just' is not a shorthand for clarity but a device for dismissal, and invites readers to hear it as a confession of unexplained assumption.",
+  "narrative" : "An essay on the word 'just' as a covert philosophical move — the way it smuggles in an unargued claim of sufficiency, collapsing rich experience into mechanism without explanation. Drawing on Ryle's category mistake, Whitehead's fallacy of misplaced concreteness, and Dennett's intuition pump, the chapter argues that 'just' is not a shorthand for clarity but a device for dismissal, and closes with a script illustrating the move through a crush dismissed as 'just oxytocin'.",
   "schema" : 1,
   "subject" : "021-just.md",
-  "subject-sha" : "sha256:ce3b65eb34958feef152f3ea4d5967d4d233401b9693aa161add91316a5cf890",
+  "subject-sha" : "sha256:540cdfa87f5f1de81b637e5a7d272af11b670b00c3ff47bf447ecd25a69520c4",
   "terms" : [
     {
-      "aliases" : [
-
-      ],
-      "canonical" : "Gilbert Ryle",
-      "weight" : 0.8
+      "canonical" : "Danny",
+      "weight" : 0.3
     },
     {
-      "aliases" : [
-
-      ],
-      "canonical" : "Alfred North Whitehead",
-      "weight" : 0.7
-    },
-    {
-      "aliases" : [
-
-      ],
-      "canonical" : "Daniel Dennett",
-      "weight" : 0.7
+      "canonical" : "Marcus",
+      "weight" : 0.3
     }
   ],
   "themes" : [
@@ -33,5 +20,5 @@
     "dismissal",
     "explanation vs mechanism"
   ],
-  "updated-at" : "2026-06-20T20:58:47Z"
+  "updated-at" : "2026-10-07T09:33:08Z"
 }

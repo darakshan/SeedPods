@@ -2,7 +2,7 @@
   "narrative" : "Introduces autopoiesis — Maturana and Varela's term for a system that continuously produces the very components constituting it — as the organizational definition of life, grounded in the biology of the cell. The chapter connects this self-maintaining loop to Schrödinger's thermodynamic framing, Whitehead's process philosophy, and Prigogine's dissipative structures, then establishes the loop's selective boundary as the first structural trace of interiority, bridging toward the broader argument about mind and cognition developed in surrounding chapters.",
   "schema" : 1,
   "subject" : "012-autopoiesis.md",
-  "subject-sha" : "sha256:7bf3e78ea1506efda46aab3700de50a90aeb512bbb4625c569d450224a41cc28",
+  "subject-sha" : "sha256:cc338db1e9639c1246424bf1e99835f3b395c62a78832bd6eab5a80a4c2ea2bc",
   "terms" : [
     {
       "canonical" : "Humberto Maturana",
@@ -33,5 +33,5 @@
     "process philosophy",
     "interiority"
   ],
-  "updated-at" : "2026-06-23T19:05:20Z"
+  "updated-at" : "2026-10-07T09:53:36Z"
 }

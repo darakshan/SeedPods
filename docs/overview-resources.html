@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>11 Resources: Overview · SeedPods</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;600&family=DM+Mono:wght@300;400&display=swap">
+<link rel="icon" href="logo.svg">
+<link rel="stylesheet" href="site.css">
+<script src="pods.js"></script>
+<script src="nav.js"></script>
+<script src="live.js"></script>
+<script src="browse.js"></script>
+</head>
+<body>
+<nav class="site-nav" data-pod-filename="overview-resources"><span class="nav-title">SeedPods</span><div class="nav-right"><a class="nav-home" href="index.html" aria-label="Contents" title="Contents"><svg class="nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></a><button type="button" class="nav-search-btn" onclick="seedNavOpenSearch()" aria-label="Search" title="Search"><svg class="nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button><span class="header-nav-prev header-nav-disabled" data-pod-nav="prev" aria-hidden="true" title="Previous"><svg class="nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></span><span class="header-nav-next header-nav-disabled" data-pod-nav="next" aria-hidden="true" title="Next"><svg class="nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></span></div></nav>
+<div class="wrap">
+  <div class="subject-header fade cat-colored" style="--cat-bg:#A6C3F5"><h1>11 Resources: Overview</h1></div>
+  
+  <div class="ov-list"><div class="ov-row" data-href="100-todo.html"><div class="seed-row-thumb seed-row-thumb--empty"></div><div class="ov-row-body"><div class="ov-title"><a class="ov-row-link nav-push" href="100-todo.html"><span class="ov-num">11.1</span> To-Do List</a></div></div></div>
+<div class="ov-row" data-href="notes.html"><div class="seed-row-thumb seed-row-thumb--empty"></div><div class="ov-row-body"><div class="ov-title"><a class="ov-row-link nav-push" href="notes.html"><span class="ov-num">11.2</span> Notes</a></div><div class="ov-argument">Notes gathered from across the chapters.</div></div></div>
+<div class="ov-row" data-href="glossary.html"><div class="seed-row-thumb seed-row-thumb--empty"></div><div class="ov-row-body"><div class="ov-title"><a class="ov-row-link nav-push" href="glossary.html"><span class="ov-num">11.3</span> Glossary</a></div><div class="ov-argument">Key terms used throughout, each linking back to where it is introduced.</div></div></div>
+<div class="ov-row" data-href="bibliography.html"><div class="seed-row-thumb seed-row-thumb--empty"></div><div class="ov-row-body"><div class="ov-title"><a class="ov-row-link nav-push" href="bibliography.html"><span class="ov-num">11.4</span> Bibliography</a></div><div class="ov-argument">Sources cited across the chapters, with links back to each citation.</div></div></div>
+<div class="ov-row" data-href="images.html"><div class="seed-row-thumb seed-row-thumb--empty"></div><div class="ov-row-body"><div class="ov-title"><a class="ov-row-link nav-push" href="images.html"><span class="ov-num">11.5</span> Images</a></div><div class="ov-argument">Every figure in the book, with its caption and credits.</div></div></div>
+<div class="ov-row" data-href="map.html"><div class="seed-row-thumb seed-row-thumb--empty"></div><div class="ov-row-body"><div class="ov-title"><a class="ov-row-link nav-push" href="map.html"><span class="ov-num">11.6</span> Map</a></div><div class="ov-argument">How the chapters connect — the relationships between them.</div></div></div></div>
+</div>
+<div class="page-end" id="page-end-version">
+  <button class="page-end-logo" aria-label="Show page info"
+    onmouseenter="typeof seedNavShowVersion==='function'&&seedNavShowVersion(true)"
+    onmouseleave="typeof seedNavShowVersion==='function'&&seedNavShowVersion(false)"
+    ontouchend="typeof seedNavToggleVersion==='function'&&(seedNavToggleVersion(),event.preventDefault())">
+    <img src="logo.svg" alt="" width="32" height="32">
+  </button>
+  <span class="page-end-version" aria-hidden="true">Built 10/6/26 01:20</span>
+</div>
+<script>(function(){
+  function init(){
+    var list=document.querySelector(".ov-list");
+    if(!list)return;
+    list.addEventListener("click",function(e){
+      if(e.target.closest("a"))return;
+      var row=e.target.closest(".ov-row");
+      var a=row&&row.querySelector("a.ov-row-link");
+      if(a)a.click();
+    });
+  }
+  if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",init);}else{init();}
+})();</script>
+</body></html>

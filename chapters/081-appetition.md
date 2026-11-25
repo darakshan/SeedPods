@@ -2,7 +2,7 @@
 @status prelim
 @pub-time 2026-07-21T00:00Z
 @related 005, 055, 066, 069, 077
-@edit-time 2026-07-21T20:43Z
+@edit-time 2026-07-28T23:11Z
 
 @argument
 Whitehead had a word for how each moment reaches toward the next one, not yet real: @term(appetition, "Whitehead's term for the felt reach of each occasion toward a future not yet actual. Where prehension is how an event feels its past, appetition is how it feels its next possibility. The forward pole of process: not causation from behind but attraction from ahead.").
@@ -15,7 +15,7 @@ It began as an etymological question and ended in cosmology.
 
 ---
 
-**Author.** Did Alfred North Whitehead popularize a word that was already being used, or a word that was once in English but had gone dormant, or did he invent it by a kind of back-formation?
+**Author.** Did Alfred North Whitehead popularize @comment(2026-07-28 16:11:35.681, darakshan, open, the word prehension)a word@comment-end(2026-07-28 16:11:35.681) that was already being used, or a word that was once in English but had gone dormant, or did he invent it by a kind of back-formation?
 
 **Gemini.** He popularized a technical word that was already actively in use in anatomy and zoology.
 Long before Whitehead adopted @term(prehension) into his process philosophy in the 1920s, biologists used it to describe the physical act of grasping, an animal's prehensile tail, a hand closing around a stone (see @ref(whitehead, "Whitehead, Alfred North", "*Process and Reality*. Macmillan, 1929.", "Whitehead's technical usage. The zoological/anatomical usage predates this by roughly a century.")).

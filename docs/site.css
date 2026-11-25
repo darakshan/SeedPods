@@ -223,47 +223,70 @@ a.bib-ref:hover{color:var(--accent)}
 /* Fixed-height slot with the image pinned to the bottom, so captions line up across a row. */
 .img-thumb{display:flex;align-items:flex-end;justify-content:center;height:120px}
 .img-thumb img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border:1px solid var(--line);border-radius:3px;display:block}
-.img-caption{line-height:1.35}
-.img-credit{color:var(--dim);font-size:.74rem}
+.img-caption{line-height:1.35;text-align:center}
+/* Credit + section-number line, centered beneath the caption to match the thumbnail above. */
+.img-credit{color:var(--dim);font-size:.74rem;text-align:center}
 .img-credit cite{font-style:italic;margin-right:.5em}
-.img-backref{font-family:'DM Mono',monospace;font-size:.75rem;color:var(--warm);white-space:nowrap;margin-right:.35em}
+/* Section numbers sit no larger than the caption (.8rem) — the smallest text in the entry. */
+.img-backref{font-family:'DM Mono',monospace;font-size:.68rem;color:var(--warm);white-space:nowrap;margin-right:.35em}
 .img-backref:hover{color:var(--accent)}
 /* Table of contents (@toc) — nested numbered list */
-.toc-root{font-size:.98rem}
+.toc-root{font-size:.98rem;--toc-gutter-w:1.8rem;--toc-gutter-bg:rgba(0,0,0,.085);--toc-status-bg:rgba(0,0,0,.04)}
 .toc-list{list-style:none;margin:0;padding:0}
-/* Depth indent rides on the row *body*'s left padding (set inline, by depth), NOT on the row
-   container — that keeps the left arrow column (`.toc-gutter`) aligned in one column at every
-   depth while the hue background still fills the row full-width, only the text pushed in.
-   `user-select` off so clicking an arrow/row doesn't start a text selection. */
-.toc-chapter,.toc-section-head,.toc-section-line{display:flex;align-items:baseline;gap:.1rem;padding:.22rem .45rem;-webkit-user-select:none;user-select:none}
+/* Each TOC row is a real three-column grid: [tree control] [chapter status] [number + title].
+   The first two are fixed-width bands in distinct greys (`--toc-gutter-bg`, `--toc-status-bg`);
+   only the third carries the row's assigned toc hue — painted on `.toc-row-body`, so the colour
+   no longer leaks under the control columns. The status column is optional: its track is
+   zero-wide (`var(--toc-status-w,0)`) until the app reveals it by setting `--toc-status-w` on
+   :root (owner browsing in the app); in every browser it stays collapsed, no `:has()` needed.
+   Depth indent rides on the third column's left padding (set inline, by depth) so the two fixed
+   columns stay aligned at every depth. `overflow:hidden` clips the cell backgrounds to the row's
+   rounded corners; `user-select` off so clicking an arrow/row doesn't start a text selection. */
+.toc-chapter,.toc-section-head,.toc-section-line{display:grid;grid-template-columns:var(--toc-gutter-w) var(--toc-status-w,0) minmax(0,1fr);align-items:stretch;border-radius:5px;overflow:hidden;-webkit-user-select:none;user-select:none}
 .toc-section{line-height:1.5}
 .toc-num{display:inline-block;min-width:3ch;font-family:'DM Mono',monospace;font-size:.8rem;color:var(--warm)}
-.toc-filenum{font-family:'DM Mono',monospace;font-size:.62rem;color:var(--dim)}
 .toc-section-name{font-weight:600;color:var(--ink)}
 .toc-chapter-title{color:var(--link)}
-/* The left arrow column: a fixed-width strip painted a slightly darker shade of the row hue
-   (the translucent overlay darkens whatever `--toc-hue` sits behind it). It holds the caret on
-   collapsible sections and is empty elsewhere; the negative margins pull it flush to the row's
-   left edge and over the row's vertical padding so it reads as one continuous column. */
-.toc-gutter{align-self:stretch;display:flex;align-items:center;justify-content:center;flex-shrink:0;width:1.8rem;margin:-.22rem .35rem -.22rem -.45rem;border-radius:5px 0 0 5px;background:rgba(0,0,0,.06);border:none;padding:0;color:inherit;font:inherit}
+/* Column 1 — the tree-control band (the darker grey). Holds the caret on collapsible sections,
+   empty elsewhere; a grid cell stretched to the full row height so it reads as one column. */
+.toc-gutter{display:flex;align-items:center;justify-content:center;background:var(--toc-gutter-bg);border:none;padding:0;color:inherit;font:inherit}
 .toc-gutter-toggle{cursor:pointer}
-.toc-gutter-toggle:hover{background:rgba(0,0,0,.11)}
+.toc-gutter-toggle:hover{background:rgba(0,0,0,.13)}
 .toc-gutter-toggle:hover .toc-arrow{color:var(--warm)}
+/* Column 2 — the optional chapter-status band (the lighter grey). Present on every row for a
+   clean column; the app fills the glyph on checkable chapters (PodBrowserView.checkoutColumnJS)
+   and leaves it empty elsewhere. The grid track collapses it to zero width until the app sets
+   `--toc-status-w`, so `overflow:hidden` here keeps any stray content clipped while collapsed. */
+.toc-status{display:flex;align-items:center;justify-content:center;background:var(--toc-status-bg);min-width:0;overflow:hidden;font-size:.95em;line-height:1;color:inherit}
+/* Back-compat shim (remove once the grid-aware app has shipped everywhere). A pre-grid app
+   build injects its own `.goss-checkout-cell` before `.toc-row-body`; as a 4th grid child that
+   would overflow the three tracks and wrap the title onto a second line. Hiding it drops the row
+   back to three items so the grid stays intact — the cost is only that an owner on a stale app
+   sees no checkout glyphs until they update (the column stays collapsed, since the old app never
+   sets `--toc-status-w`). The class exists ONLY when an old app injected it, so this never
+   affects the new app or a plain browser. */
+.toc-chapter > .goss-checkout-cell{display:none!important}
 /* The clickable body fills the rest of the row: it opens the page (chapter / section Overview)
    or, for a nested section with no Overview page, toggles like the arrow. */
-.toc-row-body{flex:1 1 auto;display:flex;align-items:baseline;gap:.4rem;min-width:0;background:none;border:none;font:inherit;color:inherit;text-align:left;cursor:pointer;padding:0}
+/* Column 3 — number + title; the only column that carries the toc hue (see appendTocHueRules,
+   which paints this cell's background). Its own padding gives the text room; depth indent adds
+   to the left padding inline. */
+.toc-row-body{display:flex;align-items:baseline;gap:.4rem;min-width:0;background:none;border:none;font:inherit;color:inherit;text-align:left;cursor:pointer;padding:.22rem .45rem}
 .toc-row-static{cursor:default}
 .toc-row-body:hover .toc-section-name,.toc-row-body:hover .toc-chapter-title{color:var(--warm)}
 .toc-row-static:hover .toc-chapter-title{color:var(--link)}
 /* Treeview: any section with children collapses/expands; the caret rotates, children hide. */
 .toc-controls{display:flex;gap:.5rem;margin-bottom:.7rem}
+/* Contents header row: the By chapter/By slug toggle and Expand/Collapse controls share one line. */
+.toc-header{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;margin:0 0 .7rem}
+.toc-header .sort-toggle,.toc-header .toc-controls{margin-bottom:0}
 .toc-ctl-btn{font-family:'DM Mono',monospace;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);background:none;border:1px solid var(--line);border-radius:3px;padding:.2rem .5rem;cursor:pointer}
 .toc-ctl-btn:hover{color:var(--warm);border-color:var(--warm)}
 /* The caret itself: a larger glyph, centred in the arrow column, that rotates when collapsed. */
 .toc-arrow{display:inline-block;color:var(--dim);font-size:1.4rem;line-height:1;transition:transform .15s}
 .toc-collapsed > .toc-section-head .toc-arrow{transform:rotate(-90deg)}
 .toc-collapsed > .toc-list{display:none}
-/* By-pod table view: sortable header columns (click to sort, arrow shows direction). */
+/* By-slug table view: sortable header columns (click to sort, arrow shows direction). */
 .toc-table{margin-top:.4rem}
 .toc-table .toc-th{padding:0;cursor:pointer}
 .toc-table .toc-th-btn{display:inline-flex;align-items:center;gap:.3ch;font:inherit;color:inherit;letter-spacing:inherit;text-transform:inherit;background:none;border:none;padding:.8rem 1rem .8rem 0;cursor:pointer}
@@ -499,12 +522,15 @@ details.category-group summary.index-tag-name{cursor:pointer;list-style:none;mar
 details.category-group summary.index-tag-name::-webkit-details-marker{display:none}
 .cat-toggle-icon::before{content:'▸\00a0'}
 details.category-group[open] .cat-toggle-icon::before{content:'▾\00a0'}
-/* Page end logo */
-.page-end{margin-top:7rem;margin-bottom:2rem;text-align:center}
+/* Page end logo. The logo is the bottom-most element; its "Built …" / "Edited …" stamp appears
+   ABOVE the logo on hover (see `.page-end-version` below), so it clears the app's floating lozenge
+   and the iOS home-indicator safe area rather than sitting under them. */
+.page-end{position:relative;margin-top:7rem;margin-bottom:calc(2rem + env(safe-area-inset-bottom,0px));text-align:center}
 .page-end-logo{display:inline-block;opacity:.5;transition:opacity .2s;background:none;border:none;padding:0;cursor:pointer}
 .page-end-logo:hover{opacity:.85}
 .page-end-logo img{display:block}
-.page-end-version{display:block;margin-top:.35rem;font-size:.75rem;opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}
+/* Positioned above the logo (`bottom:100%`) so it rises above the hovering cursor, never below it. */
+.page-end-version{position:absolute;left:0;right:0;bottom:100%;margin-bottom:.35rem;font-size:.75rem;opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}
 .page-end.page-end-version-visible .page-end-version,.page-end-version.page-end-version-visible{opacity:.7;visibility:visible}
 /* Mobile simulation (?mobile query param) */
 .mobile-sim{font-size:15px}
@@ -552,21 +578,20 @@ details.category-group[open] .cat-toggle-icon::before{content:'▾\00a0'}
 /* Browse @comment markers: the selected text, wrapped in place by the builder
    (<span class="comment" data-comment-*>). Visible + styleable with no app JS, so it
    degrades gracefully on export / old clients; the phase-2 client enhances these. */
-.comment{
+/* Only OPEN comments paint — mirrors the app's decorate()/openSpans() (open-only), so a
+   settled (accepted/rejected) or retracted (withdrawn) comment leaves no active-looking
+   highlight. Base `.comment` is inert; `withdrawn` had been leaking amber on the website
+   because the old rule zeroed only accepted/rejected. */
+.comment[data-comment-status="open"]{
   background:rgba(255,224,138,.40);
   border-bottom:1px dotted #b9912f;
   cursor:help;
 }
-.comment[data-comment-status="accepted"],
-.comment[data-comment-status="rejected"]{
-  background:transparent;
-  border-bottom:none;
-}
-.comment:hover{
+.comment[data-comment-status="open"]:hover{
   background:rgba(255,224,138,.70);
 }
-/* Pure-CSS note preview on hover (no JS); the rich UI comes later. */
-.comment[data-comment-note]:hover::after{
+/* Pure-CSS note preview on hover (no JS); the rich UI comes later. Open comments only. */
+.comment[data-comment-status="open"][data-comment-note]:hover::after{
   content:attr(data-comment-author) " \00b7 " attr(data-comment-note);
   position:absolute;
   margin-top:1.5em;
@@ -583,21 +608,4 @@ details.category-group[open] .cat-toggle-icon::before{content:'▾\00a0'}
   box-shadow:0 2px 10px rgba(0,0,0,.3);
 }
 
-/* --- project overrides --- */
-/* ---------------------------------------------------------------------------
- *  config/site.css — codex CSS overrides
- *
- *  This file is appended on top of the server's baseline `site.css` when this
- *  codex is rendered. Anything you put here applies to THIS codex only and
- *  takes precedence over the baseline (later rules win, same specificity).
- *
- *  Examples you might add:
- *    body              { background: #fafafa; }   /* warmer paper      */
- *    .premise          { color: #2a2a2a; }        /* darker subtitle   */
- *    .subject-header   { padding-top: 2rem; }     /* roomier header    */
- *
- *  Leave this file empty (or delete it) to use the baseline CSS unchanged.
- *  Future baseline edits land automatically; nothing here is overwritten.
- * --------------------------------------------------------------------------- */
-
-body{overflow-x:clip}.subject-header.cat-colored{margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);padding-left:calc(50vw - 50%);padding-right:calc(50vw - 50%);background:var(--cat-bg)}.toc-chapter.toc-hue,.toc-section-head.toc-hue,.toc-section-line.toc-hue{background:var(--toc-hue);border-radius:5px;padding-left:.45rem;padding-right:.45rem}
+body{overflow-x:clip}.subject-header.cat-colored{margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);padding-left:calc(50vw - 50%);padding-right:calc(50vw - 50%);background:var(--cat-bg)}.toc-chapter.toc-hue>.toc-row-body,.toc-section-head.toc-hue>.toc-row-body,.toc-section-line.toc-hue>.toc-row-body{background:var(--toc-hue)}

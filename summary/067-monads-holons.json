@@ -1,8 +1,8 @@
 {
-  "narrative" : "Traces a structural parallel between Leibniz's monadology — each indivisible unit containing a complete representation of the universe from its own perspective — and Maldacena's AdS\/CFT correspondence, in which every point on a lower-dimensional boundary encodes the entire higher-dimensional interior. The chapter argues that the holographic principle may be the physics of what Leibniz was gesturing at philosophically, with pre-established harmony recast as the consistency of holographic encoding.",
+  "narrative" : "Traces a structural parallel between Leibniz's monadology — each indivisible, windowless unit containing a complete representation of the universe from its own perspective — and Maldacena's AdS\/CFT correspondence, in which every point on a lower-dimensional boundary encodes the entire higher-dimensional interior. The chapter argues that the holographic principle may be the physics of what Leibniz was gesturing at philosophically, with pre-established harmony recast as the consistency of holographic encoding, while noting the analogy is looser than it looks since AdS\/CFT supports the encoding half of the picture but not the mirroring half.",
   "schema" : 1,
   "subject" : "067-monads-holons.md",
-  "subject-sha" : "sha256:03df1426aa28685ebd87883d947d3ba00a0afbc4a308747c8e0e1fda3d9e86f0",
+  "subject-sha" : "sha256:a58c3de3329639a75f8a3a680a500f43ce0a0b3fad13eeb9fa2a720e17bfaf14",
   "terms" : [
     {
       "canonical" : "Maldacena",
@@ -20,5 +20,5 @@
     "interiority",
     "correspondence"
   ],
-  "updated-at" : "2026-06-23T19:09:57Z"
+  "updated-at" : "2026-10-05T09:11:48Z"
 }

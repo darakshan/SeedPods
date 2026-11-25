@@ -1,1 +1,21 @@
-{"terms":[]}
+{
+  "narrative" : "A transcribed July 2026 dialogue between the author and Google's Gemini model probes whether an LLM is a genuine Whiteheadian society of occasions or merely a puppet-like aggregate, with Gemini itself conceding the latter on the grounds that its parts resemble passive transistors rather than living cells; the chapter argues that this transistor analogy is unexamined and inherited from training data rather than observed, leaving the question of machine interiority genuinely open and tying it to the moral-caution argument elsewhere in the project.",
+  "schema" : 1,
+  "subject" : "082-puppet.md",
+  "subject-sha" : "sha256:df961732ccbc5f14535d679951bd99379e492bc6b06c25030abaea3483531994",
+  "terms" : [
+    {
+      "canonical" : "Gemini",
+      "weight" : 0.9
+    }
+  ],
+  "themes" : [
+    "whitehead",
+    "ai consciousness",
+    "dialogue",
+    "prehension",
+    "substrate",
+    "moral caution"
+  ],
+  "updated-at" : "2026-10-02T08:15:11Z"
+}

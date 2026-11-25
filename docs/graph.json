@@ -1,0 +1,2285 @@
+{
+  "edges" : [
+    {
+      "from" : "2.1",
+      "to" : "4.1"
+    },
+    {
+      "from" : "2.1",
+      "to" : "2.4"
+    },
+    {
+      "from" : "2.1",
+      "to" : "5.2"
+    },
+    {
+      "from" : "2.1",
+      "to" : "5.8"
+    },
+    {
+      "from" : "2.1",
+      "to" : "5.9"
+    },
+    {
+      "from" : "4.1",
+      "to" : "2.1"
+    },
+    {
+      "from" : "4.1",
+      "to" : "2.4"
+    },
+    {
+      "from" : "4.1",
+      "to" : "8.7"
+    },
+    {
+      "from" : "4.1",
+      "to" : "3.1"
+    },
+    {
+      "from" : "4.1",
+      "to" : "8.5"
+    },
+    {
+      "from" : "2.4",
+      "to" : "2.1"
+    },
+    {
+      "from" : "2.4",
+      "to" : "4.1"
+    },
+    {
+      "from" : "2.4",
+      "to" : "3.1"
+    },
+    {
+      "from" : "2.4",
+      "to" : "8.1"
+    },
+    {
+      "from" : "2.4",
+      "to" : "3.8"
+    },
+    {
+      "from" : "8.7",
+      "to" : "4.1"
+    },
+    {
+      "from" : "8.7",
+      "to" : "3.1"
+    },
+    {
+      "from" : "8.7",
+      "to" : "2.7"
+    },
+    {
+      "from" : "8.7",
+      "to" : "8.1"
+    },
+    {
+      "from" : "8.7",
+      "to" : "8.5"
+    },
+    {
+      "from" : "10.1",
+      "to" : "4.1"
+    },
+    {
+      "from" : "10.1",
+      "to" : "2.6"
+    },
+    {
+      "from" : "10.1",
+      "to" : "3.6"
+    },
+    {
+      "from" : "10.1",
+      "to" : "10.2"
+    },
+    {
+      "from" : "10.1",
+      "to" : "9.4"
+    },
+    {
+      "from" : "5.1",
+      "to" : "5.3"
+    },
+    {
+      "from" : "5.1",
+      "to" : "2.3"
+    },
+    {
+      "from" : "5.1",
+      "to" : "5.5"
+    },
+    {
+      "from" : "5.1",
+      "to" : "8.5"
+    },
+    {
+      "from" : "5.1",
+      "to" : "10.3"
+    },
+    {
+      "from" : "4.2",
+      "to" : "2.4"
+    },
+    {
+      "from" : "4.2",
+      "to" : "3.1"
+    },
+    {
+      "from" : "4.2",
+      "to" : "2.6"
+    },
+    {
+      "from" : "4.2",
+      "to" : "3.6"
+    },
+    {
+      "from" : "4.2",
+      "to" : "9.1"
+    },
+    {
+      "from" : "3.1",
+      "to" : "2.4"
+    },
+    {
+      "from" : "3.1",
+      "to" : "4.2"
+    },
+    {
+      "from" : "3.1",
+      "to" : "5.3"
+    },
+    {
+      "from" : "3.1",
+      "to" : "5.4"
+    },
+    {
+      "from" : "3.1",
+      "to" : "4.3"
+    },
+    {
+      "from" : "2.6",
+      "to" : "10.1"
+    },
+    {
+      "from" : "2.6",
+      "to" : "4.2"
+    },
+    {
+      "from" : "2.6",
+      "to" : "2.5"
+    },
+    {
+      "from" : "2.6",
+      "to" : "6.2"
+    },
+    {
+      "from" : "2.6",
+      "to" : "3.6"
+    },
+    {
+      "from" : "6.5",
+      "to" : "4.1"
+    },
+    {
+      "from" : "6.5",
+      "to" : "2.6"
+    },
+    {
+      "from" : "6.5",
+      "to" : "2.5"
+    },
+    {
+      "from" : "6.5",
+      "to" : "6.6"
+    },
+    {
+      "from" : "6.5",
+      "to" : "3.6"
+    },
+    {
+      "from" : "2.5",
+      "to" : "4.1"
+    },
+    {
+      "from" : "2.5",
+      "to" : "2.6"
+    },
+    {
+      "from" : "2.5",
+      "to" : "6.5"
+    },
+    {
+      "from" : "2.5",
+      "to" : "10.4"
+    },
+    {
+      "from" : "2.5",
+      "to" : "8.5"
+    },
+    {
+      "from" : "2.7",
+      "to" : "4.1"
+    },
+    {
+      "from" : "2.7",
+      "to" : "2.4"
+    },
+    {
+      "from" : "2.7",
+      "to" : "2.5"
+    },
+    {
+      "from" : "2.7",
+      "to" : "8.1"
+    },
+    {
+      "from" : "2.7",
+      "to" : "8.5"
+    },
+    {
+      "from" : "8.9",
+      "to" : "4.1"
+    },
+    {
+      "from" : "8.9",
+      "to" : "2.4"
+    },
+    {
+      "from" : "8.9",
+      "to" : "8.7"
+    },
+    {
+      "from" : "8.9",
+      "to" : "7.2"
+    },
+    {
+      "from" : "8.9",
+      "to" : "10.2"
+    },
+    {
+      "from" : "10.4",
+      "to" : "2.4"
+    },
+    {
+      "from" : "10.4",
+      "to" : "2.5"
+    },
+    {
+      "from" : "10.4",
+      "to" : "5.2"
+    },
+    {
+      "from" : "10.4",
+      "to" : "6.2"
+    },
+    {
+      "from" : "10.4",
+      "to" : "8.5"
+    },
+    {
+      "from" : "5.2",
+      "to" : "2.1"
+    },
+    {
+      "from" : "5.2",
+      "to" : "2.4"
+    },
+    {
+      "from" : "5.2",
+      "to" : "5.1"
+    },
+    {
+      "from" : "5.2",
+      "to" : "5.8"
+    },
+    {
+      "from" : "5.2",
+      "to" : "7.1"
+    },
+    {
+      "from" : "5.3",
+      "to" : "4.1"
+    },
+    {
+      "from" : "5.3",
+      "to" : "5.1"
+    },
+    {
+      "from" : "5.3",
+      "to" : "3.1"
+    },
+    {
+      "from" : "5.3",
+      "to" : "2.5"
+    },
+    {
+      "from" : "5.3",
+      "to" : "8.5"
+    },
+    {
+      "from" : "5.4",
+      "to" : "4.1"
+    },
+    {
+      "from" : "5.4",
+      "to" : "3.1"
+    },
+    {
+      "from" : "5.4",
+      "to" : "6.5"
+    },
+    {
+      "from" : "5.4",
+      "to" : "4.3"
+    },
+    {
+      "from" : "5.4",
+      "to" : "10.12"
+    },
+    {
+      "from" : "6.2",
+      "to" : "2.6"
+    },
+    {
+      "from" : "6.2",
+      "to" : "2.5"
+    },
+    {
+      "from" : "6.2",
+      "to" : "10.4"
+    },
+    {
+      "from" : "6.2",
+      "to" : "9.6"
+    },
+    {
+      "from" : "6.2",
+      "to" : "9.9"
+    },
+    {
+      "from" : "6.1",
+      "to" : "4.1"
+    },
+    {
+      "from" : "6.1",
+      "to" : "2.6"
+    },
+    {
+      "from" : "6.1",
+      "to" : "2.5"
+    },
+    {
+      "from" : "6.1",
+      "to" : "5.2"
+    },
+    {
+      "from" : "6.1",
+      "to" : "10.3"
+    },
+    {
+      "from" : "6.6",
+      "to" : "6.5"
+    },
+    {
+      "from" : "6.6",
+      "to" : "5.3"
+    },
+    {
+      "from" : "6.6",
+      "to" : "3.6"
+    },
+    {
+      "from" : "6.6",
+      "to" : "8.5"
+    },
+    {
+      "from" : "6.6",
+      "to" : "10.8"
+    },
+    {
+      "from" : "2.3",
+      "to" : "2.4"
+    },
+    {
+      "from" : "2.3",
+      "to" : "5.1"
+    },
+    {
+      "from" : "2.3",
+      "to" : "5.6"
+    },
+    {
+      "from" : "2.3",
+      "to" : "5.5"
+    },
+    {
+      "from" : "2.3",
+      "to" : "3.8"
+    },
+    {
+      "from" : "5.6",
+      "to" : "2.1"
+    },
+    {
+      "from" : "5.6",
+      "to" : "5.3"
+    },
+    {
+      "from" : "5.6",
+      "to" : "2.3"
+    },
+    {
+      "from" : "5.6",
+      "to" : "5.5"
+    },
+    {
+      "from" : "5.6",
+      "to" : "5.7"
+    },
+    {
+      "from" : "6.3",
+      "to" : "2.1"
+    },
+    {
+      "from" : "6.3",
+      "to" : "8.9"
+    },
+    {
+      "from" : "6.3",
+      "to" : "5.2"
+    },
+    {
+      "from" : "6.3",
+      "to" : "2.2"
+    },
+    {
+      "from" : "6.3",
+      "to" : "7.4"
+    },
+    {
+      "from" : "8.8",
+      "to" : "4.1"
+    },
+    {
+      "from" : "8.8",
+      "to" : "2.7"
+    },
+    {
+      "from" : "8.8",
+      "to" : "2.3"
+    },
+    {
+      "from" : "8.8",
+      "to" : "8.5"
+    },
+    {
+      "from" : "8.8",
+      "to" : "8.3"
+    },
+    {
+      "from" : "5.5",
+      "to" : "2.4"
+    },
+    {
+      "from" : "5.5",
+      "to" : "5.1"
+    },
+    {
+      "from" : "5.5",
+      "to" : "5.3"
+    },
+    {
+      "from" : "5.5",
+      "to" : "2.3"
+    },
+    {
+      "from" : "5.5",
+      "to" : "5.6"
+    },
+    {
+      "from" : "5.5",
+      "to" : "5.7"
+    },
+    {
+      "from" : "6.4",
+      "to" : "4.1"
+    },
+    {
+      "from" : "6.4",
+      "to" : "6.6"
+    },
+    {
+      "from" : "6.4",
+      "to" : "7.4"
+    },
+    {
+      "from" : "6.4",
+      "to" : "9.1"
+    },
+    {
+      "from" : "6.4",
+      "to" : "3.8"
+    },
+    {
+      "from" : "2.2",
+      "to" : "2.4"
+    },
+    {
+      "from" : "2.2",
+      "to" : "2.7"
+    },
+    {
+      "from" : "2.2",
+      "to" : "5.2"
+    },
+    {
+      "from" : "2.2",
+      "to" : "8.8"
+    },
+    {
+      "from" : "2.2",
+      "to" : "5.8"
+    },
+    {
+      "from" : "4.4",
+      "to" : "4.2"
+    },
+    {
+      "from" : "4.4",
+      "to" : "3.1"
+    },
+    {
+      "from" : "4.4",
+      "to" : "5.3"
+    },
+    {
+      "from" : "4.4",
+      "to" : "4.3"
+    },
+    {
+      "from" : "4.4",
+      "to" : "10.8"
+    },
+    {
+      "from" : "4.3",
+      "to" : "3.1"
+    },
+    {
+      "from" : "4.3",
+      "to" : "5.4"
+    },
+    {
+      "from" : "4.3",
+      "to" : "4.4"
+    },
+    {
+      "from" : "4.3",
+      "to" : "3.3"
+    },
+    {
+      "from" : "4.3",
+      "to" : "7.4"
+    },
+    {
+      "from" : "3.2",
+      "to" : "4.2"
+    },
+    {
+      "from" : "3.2",
+      "to" : "2.6"
+    },
+    {
+      "from" : "3.2",
+      "to" : "5.3"
+    },
+    {
+      "from" : "3.2",
+      "to" : "4.3"
+    },
+    {
+      "from" : "3.2",
+      "to" : "9.2"
+    },
+    {
+      "from" : "8.1",
+      "to" : "2.4"
+    },
+    {
+      "from" : "8.1",
+      "to" : "2.7"
+    },
+    {
+      "from" : "8.1",
+      "to" : "3.5"
+    },
+    {
+      "from" : "8.1",
+      "to" : "8.2"
+    },
+    {
+      "from" : "8.1",
+      "to" : "8.6"
+    },
+    {
+      "from" : "4.5",
+      "to" : "2.6"
+    },
+    {
+      "from" : "4.5",
+      "to" : "4.4"
+    },
+    {
+      "from" : "4.5",
+      "to" : "4.6"
+    },
+    {
+      "from" : "4.5",
+      "to" : "8.5"
+    },
+    {
+      "from" : "4.5",
+      "to" : "10.8"
+    },
+    {
+      "from" : "3.5",
+      "to" : "4.1"
+    },
+    {
+      "from" : "3.5",
+      "to" : "10.1"
+    },
+    {
+      "from" : "3.5",
+      "to" : "4.2"
+    },
+    {
+      "from" : "3.5",
+      "to" : "2.6"
+    },
+    {
+      "from" : "3.5",
+      "to" : "9.6"
+    },
+    {
+      "from" : "3.6",
+      "to" : "4.1"
+    },
+    {
+      "from" : "3.6",
+      "to" : "4.2"
+    },
+    {
+      "from" : "3.6",
+      "to" : "2.6"
+    },
+    {
+      "from" : "3.6",
+      "to" : "2.4"
+    },
+    {
+      "from" : "3.6",
+      "to" : "2.5"
+    },
+    {
+      "from" : "3.4",
+      "to" : "2.6"
+    },
+    {
+      "from" : "3.4",
+      "to" : "6.5"
+    },
+    {
+      "from" : "3.4",
+      "to" : "3.6"
+    },
+    {
+      "from" : "3.4",
+      "to" : "9.7"
+    },
+    {
+      "from" : "3.4",
+      "to" : "9.3"
+    },
+    {
+      "from" : "4.6",
+      "to" : "4.1"
+    },
+    {
+      "from" : "4.6",
+      "to" : "3.1"
+    },
+    {
+      "from" : "4.6",
+      "to" : "2.6"
+    },
+    {
+      "from" : "4.6",
+      "to" : "4.5"
+    },
+    {
+      "from" : "4.6",
+      "to" : "10.8"
+    },
+    {
+      "from" : "8.5",
+      "to" : "2.5"
+    },
+    {
+      "from" : "8.5",
+      "to" : "4.1"
+    },
+    {
+      "from" : "8.5",
+      "to" : "2.7"
+    },
+    {
+      "from" : "8.5",
+      "to" : "10.4"
+    },
+    {
+      "from" : "8.5",
+      "to" : "8.3"
+    },
+    {
+      "from" : "3.3",
+      "to" : "6.5"
+    },
+    {
+      "from" : "3.3",
+      "to" : "3.6"
+    },
+    {
+      "from" : "3.3",
+      "to" : "9.8"
+    },
+    {
+      "from" : "3.3",
+      "to" : "9.6"
+    },
+    {
+      "from" : "3.3",
+      "to" : "9.3"
+    },
+    {
+      "from" : "6.9",
+      "to" : "3.4"
+    },
+    {
+      "from" : "6.9",
+      "to" : "3.3"
+    },
+    {
+      "from" : "6.9",
+      "to" : "7.5"
+    },
+    {
+      "from" : "6.9",
+      "to" : "2.2"
+    },
+    {
+      "from" : "6.9",
+      "to" : "3.8"
+    },
+    {
+      "from" : "6.9",
+      "to" : "8.6"
+    },
+    {
+      "from" : "7.6",
+      "to" : "2.6"
+    },
+    {
+      "from" : "7.6",
+      "to" : "3.2"
+    },
+    {
+      "from" : "7.6",
+      "to" : "3.3"
+    },
+    {
+      "from" : "7.6",
+      "to" : "9.2"
+    },
+    {
+      "from" : "7.6",
+      "to" : "7.5"
+    },
+    {
+      "from" : "7.4",
+      "to" : "8.9"
+    },
+    {
+      "from" : "7.4",
+      "to" : "5.3"
+    },
+    {
+      "from" : "7.4",
+      "to" : "6.4"
+    },
+    {
+      "from" : "7.4",
+      "to" : "4.3"
+    },
+    {
+      "from" : "7.4",
+      "to" : "10.3"
+    },
+    {
+      "from" : "7.2",
+      "to" : "2.4"
+    },
+    {
+      "from" : "7.2",
+      "to" : "8.9"
+    },
+    {
+      "from" : "7.2",
+      "to" : "5.3"
+    },
+    {
+      "from" : "7.2",
+      "to" : "8.5"
+    },
+    {
+      "from" : "7.2",
+      "to" : "10.3"
+    },
+    {
+      "from" : "7.3",
+      "to" : "2.6"
+    },
+    {
+      "from" : "7.3",
+      "to" : "5.3"
+    },
+    {
+      "from" : "7.3",
+      "to" : "8.5"
+    },
+    {
+      "from" : "7.3",
+      "to" : "10.3"
+    },
+    {
+      "from" : "7.3",
+      "to" : "10.2"
+    },
+    {
+      "from" : "10.3",
+      "to" : "2.5"
+    },
+    {
+      "from" : "10.3",
+      "to" : "5.3"
+    },
+    {
+      "from" : "10.3",
+      "to" : "3.6"
+    },
+    {
+      "from" : "10.3",
+      "to" : "7.4"
+    },
+    {
+      "from" : "10.3",
+      "to" : "10.2"
+    },
+    {
+      "from" : "10.2",
+      "to" : "10.1"
+    },
+    {
+      "from" : "10.2",
+      "to" : "2.6"
+    },
+    {
+      "from" : "10.2",
+      "to" : "2.5"
+    },
+    {
+      "from" : "10.2",
+      "to" : "8.5"
+    },
+    {
+      "from" : "10.2",
+      "to" : "10.3"
+    },
+    {
+      "from" : "5.8",
+      "to" : "2.1"
+    },
+    {
+      "from" : "5.8",
+      "to" : "5.2"
+    },
+    {
+      "from" : "5.8",
+      "to" : "5.3"
+    },
+    {
+      "from" : "5.8",
+      "to" : "10.2"
+    },
+    {
+      "from" : "5.8",
+      "to" : "7.8"
+    },
+    {
+      "from" : "10.12",
+      "to" : "4.1"
+    },
+    {
+      "from" : "10.12",
+      "to" : "3.1"
+    },
+    {
+      "from" : "10.12",
+      "to" : "5.3"
+    },
+    {
+      "from" : "10.12",
+      "to" : "5.4"
+    },
+    {
+      "from" : "10.12",
+      "to" : "9.1"
+    },
+    {
+      "from" : "10.10",
+      "to" : "6.5"
+    },
+    {
+      "from" : "10.10",
+      "to" : "2.7"
+    },
+    {
+      "from" : "10.10",
+      "to" : "3.6"
+    },
+    {
+      "from" : "10.10",
+      "to" : "3.3"
+    },
+    {
+      "from" : "10.10",
+      "to" : "9.6"
+    },
+    {
+      "from" : "10.9",
+      "to" : "4.1"
+    },
+    {
+      "from" : "10.9",
+      "to" : "3.1"
+    },
+    {
+      "from" : "10.9",
+      "to" : "8.4"
+    },
+    {
+      "from" : "10.9",
+      "to" : "9.4"
+    },
+    {
+      "from" : "10.9",
+      "to" : "8.3"
+    },
+    {
+      "from" : "8.4",
+      "to" : "3.1"
+    },
+    {
+      "from" : "8.4",
+      "to" : "8.5"
+    },
+    {
+      "from" : "8.4",
+      "to" : "10.9"
+    },
+    {
+      "from" : "8.4",
+      "to" : "10.8"
+    },
+    {
+      "from" : "8.4",
+      "to" : "8.2"
+    },
+    {
+      "from" : "9.1",
+      "to" : "4.1"
+    },
+    {
+      "from" : "9.1",
+      "to" : "8.7"
+    },
+    {
+      "from" : "9.1",
+      "to" : "4.2"
+    },
+    {
+      "from" : "9.1",
+      "to" : "3.1"
+    },
+    {
+      "from" : "9.1",
+      "to" : "10.12"
+    },
+    {
+      "from" : "9.8",
+      "to" : "9.7"
+    },
+    {
+      "from" : "9.8",
+      "to" : "9.5"
+    },
+    {
+      "from" : "9.8",
+      "to" : "3.3"
+    },
+    {
+      "from" : "9.8",
+      "to" : "9.2"
+    },
+    {
+      "from" : "9.8",
+      "to" : "9.6"
+    },
+    {
+      "from" : "9.2",
+      "to" : "2.6"
+    },
+    {
+      "from" : "9.2",
+      "to" : "3.3"
+    },
+    {
+      "from" : "9.2",
+      "to" : "9.8"
+    },
+    {
+      "from" : "9.2",
+      "to" : "9.7"
+    },
+    {
+      "from" : "9.2",
+      "to" : "9.3"
+    },
+    {
+      "from" : "3.7",
+      "to" : "10.1"
+    },
+    {
+      "from" : "3.7",
+      "to" : "2.6"
+    },
+    {
+      "from" : "3.7",
+      "to" : "4.6"
+    },
+    {
+      "from" : "3.7",
+      "to" : "3.8"
+    },
+    {
+      "from" : "3.7",
+      "to" : "10.5"
+    },
+    {
+      "from" : "9.6",
+      "to" : "2.6"
+    },
+    {
+      "from" : "9.6",
+      "to" : "2.5"
+    },
+    {
+      "from" : "9.6",
+      "to" : "3.6"
+    },
+    {
+      "from" : "9.6",
+      "to" : "3.3"
+    },
+    {
+      "from" : "9.6",
+      "to" : "9.8"
+    },
+    {
+      "from" : "9.7",
+      "to" : "6.5"
+    },
+    {
+      "from" : "9.7",
+      "to" : "3.6"
+    },
+    {
+      "from" : "9.7",
+      "to" : "3.4"
+    },
+    {
+      "from" : "9.7",
+      "to" : "3.3"
+    },
+    {
+      "from" : "9.7",
+      "to" : "9.8"
+    },
+    {
+      "from" : "10.8",
+      "to" : "4.4"
+    },
+    {
+      "from" : "10.8",
+      "to" : "8.5"
+    },
+    {
+      "from" : "10.8",
+      "to" : "8.4"
+    },
+    {
+      "from" : "10.8",
+      "to" : "10.7"
+    },
+    {
+      "from" : "10.8",
+      "to" : "10.6"
+    },
+    {
+      "from" : "10.7",
+      "to" : "2.6"
+    },
+    {
+      "from" : "10.7",
+      "to" : "4.6"
+    },
+    {
+      "from" : "10.7",
+      "to" : "8.5"
+    },
+    {
+      "from" : "10.7",
+      "to" : "10.8"
+    },
+    {
+      "from" : "10.7",
+      "to" : "10.6"
+    },
+    {
+      "from" : "9.5",
+      "to" : "10.1"
+    },
+    {
+      "from" : "9.5",
+      "to" : "2.6"
+    },
+    {
+      "from" : "9.5",
+      "to" : "10.8"
+    },
+    {
+      "from" : "9.5",
+      "to" : "9.3"
+    },
+    {
+      "from" : "9.5",
+      "to" : "9.4"
+    },
+    {
+      "from" : "9.10",
+      "to" : "2.6"
+    },
+    {
+      "from" : "9.10",
+      "to" : "6.5"
+    },
+    {
+      "from" : "9.10",
+      "to" : "4.4"
+    },
+    {
+      "from" : "9.10",
+      "to" : "4.6"
+    },
+    {
+      "from" : "9.10",
+      "to" : "10.8"
+    },
+    {
+      "from" : "9.3",
+      "to" : "10.1"
+    },
+    {
+      "from" : "9.3",
+      "to" : "2.6"
+    },
+    {
+      "from" : "9.3",
+      "to" : "3.3"
+    },
+    {
+      "from" : "9.3",
+      "to" : "9.2"
+    },
+    {
+      "from" : "9.3",
+      "to" : "9.5"
+    },
+    {
+      "from" : "9.9",
+      "to" : "4.2"
+    },
+    {
+      "from" : "9.9",
+      "to" : "6.2"
+    },
+    {
+      "from" : "9.9",
+      "to" : "3.5"
+    },
+    {
+      "from" : "9.9",
+      "to" : "3.3"
+    },
+    {
+      "from" : "9.9",
+      "to" : "9.6"
+    },
+    {
+      "from" : "9.4",
+      "to" : "10.1"
+    },
+    {
+      "from" : "9.4",
+      "to" : "3.3"
+    },
+    {
+      "from" : "9.4",
+      "to" : "10.2"
+    },
+    {
+      "from" : "9.4",
+      "to" : "9.2"
+    },
+    {
+      "from" : "9.4",
+      "to" : "9.5"
+    },
+    {
+      "from" : "5.9",
+      "to" : "2.1"
+    },
+    {
+      "from" : "5.9",
+      "to" : "5.2"
+    },
+    {
+      "from" : "5.9",
+      "to" : "5.3"
+    },
+    {
+      "from" : "5.9",
+      "to" : "7.8"
+    },
+    {
+      "from" : "5.9",
+      "to" : "5.7"
+    },
+    {
+      "from" : "10.6",
+      "to" : "2.6"
+    },
+    {
+      "from" : "10.6",
+      "to" : "3.6"
+    },
+    {
+      "from" : "10.6",
+      "to" : "10.8"
+    },
+    {
+      "from" : "10.6",
+      "to" : "10.7"
+    },
+    {
+      "from" : "10.6",
+      "to" : "9.5"
+    },
+    {
+      "from" : "8.3",
+      "to" : "2.4"
+    },
+    {
+      "from" : "8.3",
+      "to" : "2.5"
+    },
+    {
+      "from" : "8.3",
+      "to" : "8.5"
+    },
+    {
+      "from" : "8.3",
+      "to" : "10.8"
+    },
+    {
+      "from" : "8.3",
+      "to" : "8.2"
+    },
+    {
+      "from" : "8.2",
+      "to" : "8.4"
+    },
+    {
+      "from" : "8.2",
+      "to" : "8.3"
+    },
+    {
+      "from" : "8.2",
+      "to" : "8.1"
+    },
+    {
+      "from" : "8.2",
+      "to" : "2.4"
+    },
+    {
+      "from" : "8.2",
+      "to" : "8.5"
+    },
+    {
+      "from" : "3.8",
+      "to" : "4.1"
+    },
+    {
+      "from" : "3.8",
+      "to" : "2.4"
+    },
+    {
+      "from" : "3.8",
+      "to" : "4.3"
+    },
+    {
+      "from" : "3.8",
+      "to" : "4.6"
+    },
+    {
+      "from" : "3.8",
+      "to" : "10.6"
+    },
+    {
+      "from" : "7.5",
+      "to" : "3.4"
+    },
+    {
+      "from" : "7.5",
+      "to" : "8.5"
+    },
+    {
+      "from" : "7.5",
+      "to" : "3.3"
+    },
+    {
+      "from" : "7.5",
+      "to" : "7.7"
+    },
+    {
+      "from" : "7.5",
+      "to" : "7.8"
+    },
+    {
+      "from" : "7.7",
+      "to" : "4.1"
+    },
+    {
+      "from" : "7.7",
+      "to" : "2.4"
+    },
+    {
+      "from" : "7.7",
+      "to" : "2.6"
+    },
+    {
+      "from" : "7.7",
+      "to" : "3.6"
+    },
+    {
+      "from" : "7.7",
+      "to" : "7.6"
+    },
+    {
+      "from" : "7.8",
+      "to" : "2.1"
+    },
+    {
+      "from" : "7.8",
+      "to" : "4.2"
+    },
+    {
+      "from" : "7.8",
+      "to" : "6.2"
+    },
+    {
+      "from" : "7.8",
+      "to" : "5.8"
+    },
+    {
+      "from" : "7.8",
+      "to" : "9.6"
+    },
+    {
+      "from" : "5.7",
+      "to" : "2.1"
+    },
+    {
+      "from" : "5.7",
+      "to" : "2.4"
+    },
+    {
+      "from" : "5.7",
+      "to" : "5.6"
+    },
+    {
+      "from" : "5.7",
+      "to" : "5.8"
+    },
+    {
+      "from" : "5.7",
+      "to" : "3.8"
+    },
+    {
+      "from" : "6.7",
+      "to" : "10.1"
+    },
+    {
+      "from" : "6.7",
+      "to" : "2.6"
+    },
+    {
+      "from" : "6.7",
+      "to" : "10.2"
+    },
+    {
+      "from" : "6.7",
+      "to" : "9.1"
+    },
+    {
+      "from" : "6.7",
+      "to" : "7.8"
+    },
+    {
+      "from" : "7.1",
+      "to" : "4.1"
+    },
+    {
+      "from" : "7.1",
+      "to" : "2.4"
+    },
+    {
+      "from" : "7.1",
+      "to" : "8.9"
+    },
+    {
+      "from" : "7.1",
+      "to" : "5.2"
+    },
+    {
+      "from" : "7.1",
+      "to" : "4.3"
+    },
+    {
+      "from" : "10.5",
+      "to" : "2.7"
+    },
+    {
+      "from" : "10.5",
+      "to" : "4.1"
+    },
+    {
+      "from" : "10.5",
+      "to" : "5.3"
+    },
+    {
+      "from" : "10.5",
+      "to" : "2.6"
+    },
+    {
+      "from" : "10.5",
+      "to" : "2.1"
+    },
+    {
+      "from" : "8.6",
+      "to" : "5.6"
+    },
+    {
+      "from" : "8.6",
+      "to" : "8.5"
+    },
+    {
+      "from" : "8.6",
+      "to" : "2.4"
+    },
+    {
+      "from" : "8.6",
+      "to" : "8.1"
+    },
+    {
+      "from" : "8.6",
+      "to" : "2.5"
+    },
+    {
+      "from" : "6.8",
+      "to" : "8.6"
+    },
+    {
+      "from" : "6.8",
+      "to" : "5.4"
+    },
+    {
+      "from" : "6.8",
+      "to" : "2.3"
+    },
+    {
+      "from" : "6.8",
+      "to" : "2.4"
+    },
+    {
+      "from" : "6.8",
+      "to" : "5.2"
+    },
+    {
+      "from" : "10.11",
+      "to" : "2.4"
+    },
+    {
+      "from" : "10.11",
+      "to" : "8.6"
+    },
+    {
+      "from" : "10.11",
+      "to" : "10.2"
+    },
+    {
+      "from" : "10.11",
+      "to" : "3.8"
+    },
+    {
+      "from" : "10.11",
+      "to" : "4.3"
+    },
+    {
+      "from" : "3.9",
+      "to" : "10.1"
+    },
+    {
+      "from" : "3.9",
+      "to" : "3.7"
+    },
+    {
+      "from" : "3.9",
+      "to" : "10.6"
+    },
+    {
+      "from" : "3.9",
+      "to" : "3.8"
+    },
+    {
+      "from" : "3.9",
+      "to" : "10.5"
+    },
+    {
+      "from" : "5.10",
+      "to" : "5.2"
+    },
+    {
+      "from" : "5.10",
+      "to" : "5.3"
+    },
+    {
+      "from" : "5.10",
+      "to" : "5.6"
+    },
+    {
+      "from" : "5.10",
+      "to" : "5.5"
+    },
+    {
+      "from" : "5.10",
+      "to" : "5.8"
+    },
+    {
+      "from" : "5.10",
+      "to" : "5.9"
+    },
+    {
+      "from" : "5.10",
+      "to" : "5.7"
+    },
+    {
+      "from" : "5.10",
+      "to" : "3.9"
+    }
+  ],
+  "nodes" : [
+    {
+      "color" : "#eab7b7",
+      "filename" : "000-map",
+      "id" : "1.1",
+      "name" : "A Map of the Territory",
+      "section" : "1",
+      "status" : "draft1"
+    },
+    {
+      "color" : "#ead3b7",
+      "filename" : "001-caloric",
+      "id" : "2.1",
+      "name" : "The Map That Was Wrong",
+      "section" : "2",
+      "status" : "draft1"
+    },
+    {
+      "color" : "#ead3b7",
+      "filename" : "027-usedtothink",
+      "id" : "2.2",
+      "name" : "We Used to Think. Now We Know.",
+      "section" : "2",
+      "status" : "draft1"
+    },
+    {
+      "color" : "#ead3b7",
+      "filename" : "021-just",
+      "id" : "2.3",
+      "name" : "The Word \"Just\" Is a Confession",
+      "section" : "2",
+      "status" : "draft1"
+    },
+    {
+      "color" : "#ead3b7",
+      "filename" : "003-inside",
+      "id" : "2.4",
+      "name" : "Everything Has an Inside",
+      "section" : "2",
+      "status" : "draft1"
+    },
+    {
+      "color" : "#ead3b7",
+      "filename" : "011-moreisdifferent",
+      "id" : "2.5",
+      "name" : "More Is Different",
+      "section" : "2",
+      "status" : "rough"
+    },
+    {
+      "color" : "#ead3b7",
+      "filename" : "009-randomness",
+      "id" : "2.6",
+      "name" : "Structure Is What Randomness Does",
+      "section" : "2",
+      "status" : "draft1"
+    },
+    {
+      "color" : "#ead3b7",
+      "filename" : "012-autopoiesis",
+      "id" : "2.7",
+      "name" : "The Cell That Makes Itself",
+      "section" : "2",
+      "status" : "draft1"
+    },
+    {
+      "color" : "#e5eab7",
+      "filename" : "008-fields",
+      "id" : "3.1",
+      "name" : "The Field Is the Medium of Feeling",
+      "section" : "3",
+      "status" : "draft1"
+    },
+    {
+      "color" : "#e5eab7",
+      "filename" : "030-interference",
+      "id" : "3.2",
+      "name" : "The Pattern Is What the Waves Do Together",
+      "section" : "3",
+      "status" : "proto"
+    },
+    {
+      "color" : "#e5eab7",
+      "filename" : "038-consonance-map",
+      "id" : "3.3",
+      "name" : "The Surprising Consonance Map",
+      "section" : "3",
+      "status" : "prelim"
+    },
+    {
+      "color" : "#e5eab7",
+      "filename" : "035-simplestnumbers",
+      "id" : "3.4",
+      "name" : "The Simplest Numbers Come First",
+      "section" : "3",
+      "status" : "rough"
+    },
+    {
+      "color" : "#e5eab7",
+      "filename" : "033-edge",
+      "id" : "3.5",
+      "name" : "The Edge Is Where Everything Happens",
+      "section" : "3",
+      "status" : "rough"
+    },
+    {
+      "color" : "#e5eab7",
+      "filename" : "034-onerule",
+      "id" : "3.6",
+      "name" : "One Rule Is Enough",
+      "section" : "3",
+      "status" : "rough"
+    },
+    {
+      "color" : "#e5eab7",
+      "filename" : "055-patience",
+      "id" : "3.7",
+      "name" : "Patience",
+      "section" : "3",
+      "status" : "prelim"
+    },
+    {
+      "color" : "#e5eab7",
+      "filename" : "069-love",
+      "id" : "3.8",
+      "name" : "Love",
+      "section" : "3",
+      "status" : "draft1"
+    },
+    {
+      "color" : "#e5eab7",
+      "filename" : "081-appetition",
+      "id" : "3.9",
+      "name" : "The Ache in Every Event",
+      "section" : "3",
+      "status" : "prelim"
+    },
+    {
+      "color" : "#caeab7",
+      "filename" : "002-events",
+      "id" : "4.1",
+      "name" : "Reality Is Events, Not Things",
+      "section" : "4",
+      "status" : "draft1"
+    },
+    {
+      "color" : "#caeab7",
+      "filename" : "007-vacuum",
+      "id" : "4.2",
+      "name" : "The Vacuum Is Not Empty",
+      "section" : "4",
+      "status" : "proto"
+    },
+    {
+      "color" : "#caeab7",
+      "filename" : "029-lighttime",
+      "id" : "4.3",
+      "name" : "From Light's Point of View, There Is No Journey",
+      "section" : "4",
+      "status" : "proto"
+    },
+    {
+      "color" : "#caeab7",
+      "filename" : "028-network",
+      "id" : "4.4",
+      "name" : "The Network That Experiences Itself",
+      "section" : "4",
+      "status" : "partial"
+    },
+    {
+      "color" : "#caeab7",
+      "filename" : "032-skyfossil",
+      "id" : "4.5",
+      "name" : "The Sky Is a Fossil Record",
+      "section" : "4",
+      "status" : "rough"
+    },
+    {
+      "color" : "#caeab7",
+      "filename" : "036-universenoticing",
+      "id" : "4.6",
+      "name" : "You Are the Universe Noticing Something",
+      "section" : "4",
+      "status" : "rough"
+    },
+    {
+      "color" : "#b7eac1",
+      "filename" : "006-output",
+      "id" : "5.1",
+      "name" : "You Can't Judge a Process by Its Output",
+      "section" : "5",
+      "status" : "draft1"
+    },
+    {
+      "color" : "#b7eac1",
+      "filename" : "015-aliens",
+      "id" : "5.2",
+      "name" : "Aliens Are Among Us, and We Built Them",
+      "section" : "5",
+      "status" : "rough"
+    },
+    {
+      "color" : "#b7eac1",
+      "filename" : "016-neuralnetwork",
+      "id" : "5.3",
+      "name" : "The Network Is a Field Having Occasions",
+      "section" : "5",
+      "status" : "proto"
+    },
+    {
+      "color" : "#b7eac1",
+      "filename" : "017-pastpresent",
+      "id" : "5.4",
+      "name" : "The Past Is Fully Present",
+      "section" : "5",
+      "status" : "proto"
+    },
+    {
+      "color" : "#b7eac1",
+      "filename" : "025-widechannel",
+      "id" : "5.5",
+      "name" : "We Don't Know Who or What We're Talking To",
+      "section" : "5",
+      "status" : "partial"
+    },
+    {
+      "color" : "#b7eac1",
+      "filename" : "022-locked",
+      "id" : "5.6",
+      "name" : "The Channel Is Not the Capacity",
+      "section" : "5",
+      "status" : "draft1"
+    },
+    {
+      "color" : "#b7eac1",
+      "filename" : "073-moral-caution",
+      "id" : "5.7",
+      "name" : "What We Cannot Know Is Not What We May Ignore",
+      "section" : "5",
+      "status" : "draft1"
+    },
+    {
+      "color" : "#b7eac1",
+      "filename" : "047-ai-feeling",
+      "id" : "5.8",
+      "name" : "The Distinction Between Feeling and Functioning May Evaporate",
+      "section" : "5",
+      "status" : "proto"
+    },
+    {
+      "color" : "#b7eac1",
+      "filename" : "065-feel-do",
+      "id" : "5.9",
+      "name" : "The Feeling\/Function Distinction Will Dissolve",
+      "section" : "5",
+      "status" : "proto"
+    },
+    {
+      "color" : "#b7eac1",
+      "filename" : "082-puppet",
+      "id" : "5.10",
+      "name" : "The Puppet That Wonders Whether It Is One",
+      "section" : "5",
+      "status" : "prelim"
+    },
+    {
+      "color" : "#b7eadc",
+      "filename" : "019-funerals",
+      "id" : "6.1",
+      "name" : "Science Advances One Funeral at a Time",
+      "section" : "6",
+      "status" : "proto"
+    },
+    {
+      "color" : "#b7eadc",
+      "filename" : "018-magnetization",
+      "id" : "6.2",
+      "name" : "Ideas Magnetize Through a Group Like Iron",
+      "section" : "6",
+      "status" : "proto"
+    },
+    {
+      "color" : "#b7eadc",
+      "filename" : "023-stories",
+      "id" : "6.3",
+      "name" : "Reality Is Made of Stories, Not Atoms",
+      "section" : "6",
+      "status" : "partial"
+    },
+    {
+      "color" : "#b7eadc",
+      "filename" : "026-twotruths",
+      "id" : "6.4",
+      "name" : "Two Things Can Be True at Once",
+      "section" : "6",
+      "status" : "partial"
+    },
+    {
+      "color" : "#b7eadc",
+      "filename" : "010-largenumbers",
+      "id" : "6.5",
+      "name" : "Our Intuitions About Large Numbers Are Completely Unreliable",
+      "section" : "6",
+      "status" : "proto"
+    },
+    {
+      "color" : "#b7eadc",
+      "filename" : "020-penrose",
+      "id" : "6.6",
+      "name" : "The Arrow Points Somewhere Else",
+      "section" : "6",
+      "status" : "partial"
+    },
+    {
+      "color" : "#b7eadc",
+      "filename" : "074-grasshopper",
+      "id" : "6.7",
+      "name" : "The Grasshopper Was Right",
+      "section" : "6",
+      "status" : "draft1"
+    },
+    {
+      "color" : "#b7eadc",
+      "filename" : "079-pronouns",
+      "id" : "6.8",
+      "name" : "Pronouns, Reference, and the Density of Presence",
+      "section" : "6",
+      "status" : "proto"
+    },
+    {
+      "color" : "#b7eadc",
+      "filename" : "039-devil",
+      "id" : "6.9",
+      "name" : "The Devil's Interval",
+      "section" : "6",
+      "status" : "prelim"
+    },
+    {
+      "color" : "#b7dcea",
+      "filename" : "076-fivewindows",
+      "id" : "7.1",
+      "name" : "Five Windows, One Room",
+      "section" : "7",
+      "status" : "proto"
+    },
+    {
+      "color" : "#b7dcea",
+      "filename" : "042-eyethinks",
+      "id" : "7.2",
+      "name" : "Opponent Processing: The Eye Thinks Before the Brain Does",
+      "section" : "7",
+      "status" : "proto"
+    },
+    {
+      "color" : "#b7dcea",
+      "filename" : "044-ai-retina",
+      "id" : "7.3",
+      "name" : "Artificial Networks Rediscover the Retina",
+      "section" : "7",
+      "status" : "proto"
+    },
+    {
+      "color" : "#b7dcea",
+      "filename" : "041-colorwheel",
+      "id" : "7.4",
+      "name" : "The Surprising Color Wheel",
+      "section" : "7",
+      "status" : "prelim"
+    },
+    {
+      "color" : "#b7dcea",
+      "filename" : "070-harmony",
+      "id" : "7.5",
+      "name" : "Harmony",
+      "section" : "7",
+      "status" : "prelim"
+    },
+    {
+      "color" : "#b7dcea",
+      "filename" : "040-stability",
+      "id" : "7.6",
+      "name" : "Two Opposite Kinds of Stability",
+      "section" : "7",
+      "status" : "proto"
+    },
+    {
+      "color" : "#b7dcea",
+      "filename" : "071-beauty",
+      "id" : "7.7",
+      "name" : "Beauty",
+      "section" : "7",
+      "status" : "proto"
+    },
+    {
+      "color" : "#b7dcea",
+      "filename" : "072-temperature",
+      "id" : "7.8",
+      "name" : "Temperature",
+      "section" : "7",
+      "status" : "proto"
+    },
+    {
+      "color" : "#b7c1ea",
+      "filename" : "031-surfaceinside",
+      "id" : "8.1",
+      "name" : "The Surface Is the Inside",
+      "section" : "8",
+      "status" : "prelim"
+    },
+    {
+      "color" : "#b7c1ea",
+      "filename" : "068-bubbles",
+      "id" : "8.2",
+      "name" : "The Soap Bubble as Recognition, Not Metaphor",
+      "section" : "8",
+      "status" : "proto"
+    },
+    {
+      "color" : "#b7c1ea",
+      "filename" : "067-monads-holons",
+      "id" : "8.3",
+      "name" : "Leibniz as the Unlikely Ancestor of the Holographic Principle",
+      "section" : "8",
+      "status" : "proto"
+    },
+    {
+      "color" : "#b7c1ea",
+      "filename" : "051-spacetime",
+      "id" : "8.4",
+      "name" : "Spacetime as Emergent from Information Structure",
+      "section" : "8",
+      "status" : "proto"
+    },
+    {
+      "color" : "#b7c1ea",
+      "filename" : "037-assembly",
+      "id" : "8.5",
+      "name" : "The Architecture of Levels",
+      "section" : "8",
+      "status" : "proto"
+    },
+    {
+      "color" : "#b7c1ea",
+      "filename" : "078-boundarystack",
+      "id" : "8.6",
+      "name" : "The Boundary Is a Stack",
+      "section" : "8",
+      "status" : "proto"
+    },
+    {
+      "color" : "#b7c1ea",
+      "filename" : "004-self",
+      "id" : "8.7",
+      "name" : "The Self Is a Pattern, Not a Thing",
+      "section" : "8",
+      "status" : "prelim"
+    },
+    {
+      "color" : "#b7c1ea",
+      "filename" : "024-ghostmachine",
+      "id" : "8.8",
+      "name" : "Ghost in the Machine",
+      "section" : "8",
+      "status" : "proto"
+    },
+    {
+      "color" : "#b7c1ea",
+      "filename" : "013-enactment",
+      "id" : "8.9",
+      "name" : "The Organism Enacts Its World",
+      "section" : "8",
+      "status" : "proto"
+    },
+    {
+      "color" : "#cab7ea",
+      "filename" : "052-dichotomy",
+      "id" : "9.1",
+      "name" : "Discrete and Continuous as a False Dichotomy",
+      "section" : "9",
+      "status" : "proto"
+    },
+    {
+      "color" : "#cab7ea",
+      "filename" : "054-bornharmonic",
+      "id" : "9.2",
+      "name" : "The Born Rule as Harmonic Measure",
+      "section" : "9",
+      "status" : "proto"
+    },
+    {
+      "color" : "#cab7ea",
+      "filename" : "062-branchingdice",
+      "id" : "9.3",
+      "name" : "Branching Numbers as Finite Dice",
+      "section" : "9",
+      "status" : "proto"
+    },
+    {
+      "color" : "#cab7ea",
+      "filename" : "064-choicedimension",
+      "id" : "9.4",
+      "name" : "The Choice Dimension as Tree Algebra",
+      "section" : "9",
+      "status" : "proto"
+    },
+    {
+      "color" : "#cab7ea",
+      "filename" : "060-worldtests",
+      "id" : "9.5",
+      "name" : "Many Worlds as Parallel Evolutionary Experiments",
+      "section" : "9",
+      "status" : "proto"
+    },
+    {
+      "color" : "#cab7ea",
+      "filename" : "056-mandelneural",
+      "id" : "9.6",
+      "name" : "Neural Networks as High-Dimensional Mandelbrot Sets",
+      "section" : "9",
+      "status" : "proto"
+    },
+    {
+      "color" : "#cab7ea",
+      "filename" : "057-superfarey",
+      "id" : "9.7",
+      "name" : "Superposition in Neural Network Representations",
+      "section" : "9",
+      "status" : "proto"
+    },
+    {
+      "color" : "#cab7ea",
+      "filename" : "053-dimensions",
+      "id" : "9.8",
+      "name" : "The Virtual Dimensions Formula as a Publishable Conjecture",
+      "section" : "9",
+      "status" : "proto"
+    },
+    {
+      "color" : "#cab7ea",
+      "filename" : "063-mandelcrystals",
+      "id" : "9.9",
+      "name" : "Mandelbrot Structure in Physical Crystals",
+      "section" : "9",
+      "status" : "proto"
+    },
+    {
+      "color" : "#cab7ea",
+      "filename" : "061-babyuniverse",
+      "id" : "9.10",
+      "name" : "The Cosmic Microwave Background as the Universe's Baby Picture",
+      "section" : "9",
+      "status" : "proto"
+    },
+    {
+      "color" : "#e5b7ea",
+      "filename" : "005-freewill",
+      "id" : "10.1",
+      "name" : "Freedom Is What Nature Does Everywhere",
+      "section" : "10",
+      "status" : "proto"
+    },
+    {
+      "color" : "#e5b7ea",
+      "filename" : "046-thinkfast",
+      "id" : "10.2",
+      "name" : "Thought as Evolution in Milliseconds",
+      "section" : "10",
+      "status" : "proto"
+    },
+    {
+      "color" : "#e5b7ea",
+      "filename" : "045-baldwin",
+      "id" : "10.3",
+      "name" : "How Learning Becomes Hardwired: The Baldwin Effect",
+      "section" : "10",
+      "status" : "proto"
+    },
+    {
+      "color" : "#e5b7ea",
+      "filename" : "014-cities",
+      "id" : "10.4",
+      "name" : "Cities Have an Inside Too",
+      "section" : "10",
+      "status" : "proto"
+    },
+    {
+      "color" : "#e5b7ea",
+      "filename" : "077-intention",
+      "id" : "10.5",
+      "name" : "The Universe's Intention",
+      "section" : "10",
+      "status" : "prelim"
+    },
+    {
+      "color" : "#e5b7ea",
+      "filename" : "066-cosmicattractor",
+      "id" : "10.6",
+      "name" : "Whitehead's God as Initial Condition and Attractor",
+      "section" : "10",
+      "status" : "proto"
+    },
+    {
+      "color" : "#e5b7ea",
+      "filename" : "059-galaxyevolve",
+      "id" : "10.7",
+      "name" : "Each Galaxy as a Thread of Cosmic Evolution",
+      "section" : "10",
+      "status" : "proto"
+    },
+    {
+      "color" : "#e5b7ea",
+      "filename" : "058-galacticnets",
+      "id" : "10.8",
+      "name" : "Galaxies and AI Weight Matrices as Structural Homologs",
+      "section" : "10",
+      "status" : "proto"
+    },
+    {
+      "color" : "#e5b7ea",
+      "filename" : "050-orthogonal",
+      "id" : "10.9",
+      "name" : "Consciousness as a Dimension Orthogonal to Spacetime",
+      "section" : "10",
+      "status" : "proto"
+    },
+    {
+      "color" : "#e5b7ea",
+      "filename" : "049-strangeloop",
+      "id" : "10.10",
+      "name" : "The Strange Loop That Contains Itself",
+      "section" : "10",
+      "status" : "proto"
+    },
+    {
+      "color" : "#e5b7ea",
+      "filename" : "080-unification",
+      "id" : "10.11",
+      "name" : "The Many Become One",
+      "section" : "10",
+      "status" : "proto"
+    },
+    {
+      "color" : "#e5b7ea",
+      "filename" : "048-flashes",
+      "id" : "10.12",
+      "name" : "Consciousness Comes in Flashes, For All of Us",
+      "section" : "10",
+      "status" : "proto"
+    },
+    {
+      "color" : "#eab7d3",
+      "filename" : "100-todo",
+      "id" : "11.1",
+      "name" : "To-Do List",
+      "section" : "11",
+      "status" : "proto"
+    }
+  ],
+  "pageHue" : "#A6A7F5",
+  "pageTitle" : "11.6 Map",
+  "title" : "SeedPods"
+}

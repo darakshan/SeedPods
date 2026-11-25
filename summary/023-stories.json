@@ -1,41 +1,9 @@
 {
-  "narrative" : "Reality is never accessed directly — only through the stories we tell about it. The chapter distinguishes three nested levels of narrative (perceptual, interpretive, and dramatic), drawing on Lakoff and Johnson's conceptual metaphor, Kahneman's WYSIATI, Campbell's monomyth, Kuhn's paradigm shifts, and Goffman's performed self to argue that consensus reality is negotiated fiction that forgot it was negotiated. Byron Katie's method is presented as a practical lever for catching Level 2 interpretations before they harden into apparent perception.",
+  "narrative" : "Argues that we never access reality directly but only the stories we tell about it, distinguishing three nested levels of narrative construction — perceptual labeling, fast interpretive storytelling, and full dramatic arc — and showing that the deeper the level, the more it masquerades as unmediated perception rather than story; concludes that consensus reality is negotiated fiction that forgot it was negotiated, and that Byron Katie's inquiry method offers practical leverage for catching Level 2 interpretations before they harden into apparent fact.",
   "schema" : 1,
   "subject" : "023-stories.md",
-  "subject-sha" : "sha256:1e517092e0db2c1763a674bfb7563894d039284d91ee6efd5c47d951e87bbb9f",
+  "subject-sha" : "sha256:84067b98ffa9d4e87b431c2772631eb78397e47c645011cbab52e4036ce7f181",
   "terms" : [
-    {
-      "canonical" : "Muriel Rukeyser",
-      "weight" : 0.9
-    },
-    {
-      "canonical" : "George Lakoff",
-      "weight" : 0.8
-    },
-    {
-      "canonical" : "Mark Johnson",
-      "weight" : 0.6
-    },
-    {
-      "canonical" : "Daniel Kahneman",
-      "weight" : 0.8
-    },
-    {
-      "canonical" : "Joseph Campbell",
-      "weight" : 0.7
-    },
-    {
-      "canonical" : "Erving Goffman",
-      "weight" : 0.7
-    },
-    {
-      "canonical" : "Byron Katie",
-      "weight" : 0.7
-    },
-    {
-      "canonical" : "Thomas Kuhn",
-      "weight" : 0.6
-    },
     {
       "canonical" : "WYSIATI",
       "weight" : 0.5
@@ -49,5 +17,5 @@
     "epistemology",
     "self-construction"
   ],
-  "updated-at" : "2026-06-20T21:17:39Z"
+  "updated-at" : "2026-10-06T10:49:16Z"
 }

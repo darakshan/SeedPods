@@ -1,52 +1,17 @@
 {
-  "narrative" : "Examines why apparent contradictions often signal a framework too small for the reality it holds, arguing that the resolution is not to choose sides but to find a larger frame where both claims become aspects of the same truth. Moves from everyday disagreement through the oxytocin-vs-love example and wave-particle duality to Bohr's complementarity, Whitehead's process philosophy, and Gödel's incompleteness theorems, positioning the capacity to hold two truths simultaneously as epistemically rigorous rather than relativistic.",
+  "narrative" : "Argues that apparent contradictions between well-grounded claims usually signal a framework too small to hold both, and that the right response is not to pick a side but to find the larger frame in which both become aspects of the same truth; moves from everyday disagreement through oxytocin-vs-love and wave-particle duality to Bohr's complementarity, Whitehead's process philosophy, the caloric-to-kinetic shift in heat theory, and Gödel's incompleteness, framing this capacity as epistemically rigorous rather than relativistic.",
   "schema" : 1,
   "subject" : "026-twotruths.md",
-  "subject-sha" : "sha256:35f545de44be4381ca8be2adfb162488a128570250651a0c15de54967d9f8c65",
+  "subject-sha" : "sha256:75fa2690090c745fffaf3e59a3e6edd61a68e9e4e728d381d396e4f1f3725fba",
   "terms" : [
-    {
-      "aliases" : [
 
-      ],
-      "canonical" : "Necker cube",
-      "weight" : 0.7
-    },
-    {
-      "aliases" : [
-
-      ],
-      "canonical" : "complementarity",
-      "weight" : 0.8
-    },
-    {
-      "aliases" : [
-
-      ],
-      "canonical" : "Niels Bohr",
-      "weight" : 0.7
-    },
-    {
-      "aliases" : [
-
-      ],
-      "canonical" : "Alfred North Whitehead",
-      "weight" : 0.5
-    },
-    {
-      "aliases" : [
-
-      ],
-      "canonical" : "Kurt Gödel",
-      "weight" : 0.5
-    }
   ],
   "themes" : [
     "contradiction",
     "epistemology",
     "frameworks",
     "complementarity",
-    "polarization",
-    "emergence"
+    "polarization"
   ],
-  "updated-at" : "2026-06-20T20:59:32Z"
+  "updated-at" : "2026-10-06T11:19:58Z"
 }

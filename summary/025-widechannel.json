@@ -2,7 +2,7 @@
   "narrative" : "This chapter argues that a system's fluent, rich output — its wide channel — is evidence of a process but not evidence of what kind of process, and that our moral intuitions about which entities deserve consideration are shaped by resemblance rather than evidence. Moving from Turing through Searle, Wittgenstein, and Whitehead, it opens a third possibility beyond 'truly understands' and 'philosophically empty': a real but genuinely alien process, and concludes that irreducible uncertainty about AI interiority demands moral caution rather than dismissal.",
   "schema" : 1,
   "subject" : "025-widechannel.md",
-  "subject-sha" : "sha256:42ab42be29c3fa1f900345280d3ee33196c0495d7bcde687176000c94267aa39",
+  "subject-sha" : "sha256:7f8ac4897367bd45b17424bc0676b998149be5714ae6589bcb3682c36e560544",
   "terms" : [
     {
       "canonical" : "Turing Test",
@@ -19,6 +19,10 @@
     {
       "canonical" : "philosophical zombie",
       "weight" : 0.6
+    },
+    {
+      "canonical" : "Daniel Dennett",
+      "weight" : 0.5
     }
   ],
   "themes" : [
@@ -29,5 +33,5 @@
     "wide channel",
     "philosophical zombie"
   ],
-  "updated-at" : "2026-06-20T21:18:23Z"
+  "updated-at" : "2026-10-06T11:09:43Z"
 }

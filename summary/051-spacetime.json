@@ -2,7 +2,7 @@
   "narrative" : "Argues that spacetime geometry is not fundamental but emergent from quantum entanglement and information structure, drawing on the holographic principle, Van Raamsdonk's entanglement-tears-spacetime result, and the ER=EPR conjecture. The chapter concludes that asking where consciousness sits in spacetime may be a malformed question, since both consciousness and spacetime could be emergent from something more fundamental that is simultaneously physical and experiential.",
   "schema" : 1,
   "subject" : "051-spacetime.md",
-  "subject-sha" : "sha256:3dfeadab5ead253af13631d879614bbd18507303c432e99f5a3ab4f1ecaf9ce3",
+  "subject-sha" : "sha256:30923c47708f29c5948dfaca44923e9fed8caec4abddd7f151f3cc327e3db9ef",
   "terms" : [
     {
       "canonical" : "Van Raamsdonk",
@@ -33,5 +33,5 @@
     "consciousness",
     "information"
   ],
-  "updated-at" : "2026-06-23T19:23:51Z"
+  "updated-at" : "2026-10-05T10:13:10Z"
 }

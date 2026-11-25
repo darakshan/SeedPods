@@ -2,7 +2,7 @@
   "narrative" : "Presents evidence that Mandelbrot-like fractal structure appears in physical systems — quasicrystals, magnetic domain walls, and charge density waves — not as visual coincidence but as a natural consequence of local iterative rules operating in physical substrates. The central philosophical argument is that the mathematics is substrate-independent: crystals produce fractal boundaries because that is what local iteration generates at boundaries, not because any computation of the Mandelbrot set is occurring.",
   "schema" : 1,
   "subject" : "063-mandelcrystals.md",
-  "subject-sha" : "sha256:51aa26f670f8892971559849f52f91d4ca4ec6e1a15e635014196ea0f0f5e8e6",
+  "subject-sha" : "sha256:eb01f0271718cc2d98bf52b61598f95114e24aac52b78e660420c447995967af",
   "terms" : [
     {
       "canonical" : "Penrose tilings",
@@ -29,5 +29,5 @@
     "crystallography",
     "self-similarity"
   ],
-  "updated-at" : "2026-06-23T19:14:37Z"
+  "updated-at" : "2026-10-05T08:30:55Z"
 }

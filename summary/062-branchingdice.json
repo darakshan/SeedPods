@@ -1,25 +1,18 @@
 {
-  "narrative" : "At every Mandelbrot bifurcation the number of branches is fixed by local algebra and equals the period of the bulb, turning the boundary into a tree of finite dice. Assigning uniform probability 1\/n to each n-fold branch yields a harmonic measure that naturally weights simpler, lower-period branches more heavily — grounding the consonance hierarchy in the structure of the set rather than in imposed musical convention.",
+  "narrative" : "Argues that branching at Mandelbrot bifurcations is fixed by local algebra and equals the bulb's period, making the boundary a tree of finite dice; assigning uniform 1\/n probability to each branch favors simpler, lower-period branches, echoing the ear's consonance hierarchy, though an embedded self-correcting note flags that this uniform weighting is not actually the rigorously defined harmonic measure and the identification needs either proof or weaker phrasing.",
   "schema" : 1,
   "subject" : "062-branchingdice.md",
-  "subject-sha" : "sha256:5bfcafaadd5ecb6823bceaa9d82610789085ab586ed643f67212148ebd0c2ae2",
+  "subject-sha" : "sha256:134bb1ab35743c54d40a0fc35a6b31d57e8f8003e083975f5c2683069d64714f",
   "terms" : [
-    {
-      "canonical" : "Douady",
-      "weight" : 0.4
-    },
-    {
-      "canonical" : "Hubbard",
-      "weight" : 0.4
-    }
+
   ],
   "themes" : [
     "branching",
     "harmonic measure",
     "consonance",
     "probability",
-    "Mandelbrot boundary",
-    "tree structure"
+    "mandelbrot boundary",
+    "self-correction"
   ],
-  "updated-at" : "2026-06-23T19:15:46Z"
+  "updated-at" : "2026-10-05T08:20:42Z"
 }

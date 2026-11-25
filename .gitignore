@@ -7,4 +7,3 @@ conflicts/
 .*-incoming-*
 .*-old-*
 .DS_Store
-docs/

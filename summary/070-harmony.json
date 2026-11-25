@@ -1,41 +1,26 @@
 {
-  "narrative" : "Harmony — the experience of elements fitting together with a sense of inevitability — is traced from the simple frequency ratios shared by every musical culture, through drone-based traditions, to Western equal temperament's deliberate imperfection as the condition that makes modulation possible. The chapter links the Pythagorean comma to the irrationality of √2 as the same structural wound, invokes the Tonnetz as the map of harmonic space, and extends the concept of consonance to color, architecture, and social life without treating the extension as mere metaphor.",
+  "narrative" : "Harmony — the experience of elements fitting together with a sense of inevitability — is traced from the simple frequency ratios shared independently by every musical culture, through drone-based traditions, to Western equal temperament's deliberate imperfection as the condition that makes modulation possible. The chapter links the Pythagorean comma to the irrationality of √2 as the same structural wound, invokes the Tonnetz as the map of harmonic space composers navigate, and extends the concept of consonance to color, architecture, and social life without treating the extension as mere metaphor.",
   "schema" : 1,
   "subject" : "070-harmony.md",
-  "subject-sha" : "sha256:441bca92a4357fe2302b9fdfc2daf1c6b155ce1d6238fe73ba7421eb07ea25f8",
+  "subject-sha" : "sha256:07a816d978874c3ce45328f37b70786b17c2bea21d172d5fbde506a78b93fd11",
   "terms" : [
     {
-      "aliases" : [
-
-      ],
       "canonical" : "Jacob Collier",
       "weight" : 0.9
     },
     {
-      "aliases" : [
-
-      ],
       "canonical" : "W. A. Mathieu",
       "weight" : 0.8
     },
     {
-      "aliases" : [
-
-      ],
       "canonical" : "Leonard Cohen",
       "weight" : 0.7
     },
     {
-      "aliases" : [
-
-      ],
       "canonical" : "Farey",
       "weight" : 0.5
     },
     {
-      "aliases" : [
-
-      ],
       "canonical" : "wabi-sabi",
       "weight" : 0.4
     }
@@ -48,5 +33,5 @@
     "imperfection",
     "cultural vocabularies"
   ],
-  "updated-at" : "2026-06-20T21:09:26Z"
+  "updated-at" : "2026-10-04T11:29:37Z"
 }

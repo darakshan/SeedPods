@@ -2,7 +2,7 @@
   "narrative" : "Argues that intention is not alien to physics but an emergent property of complex self-maintaining systems, from biological organisms to artificial networks, and presses toward the hypothesis that the universe as a whole may be the kind of system whose dynamics favor — not merely permit — the arising of caring, goal-directed structures. Draws on Deacon, Kauffman, Nagel, Marder, and Teilhard de Chardin to build a graduated, naturalistic account of cosmic teleology.",
   "schema" : 1,
   "subject" : "077-intention.md",
-  "subject-sha" : "sha256:8ec393be154053775606082a0a285592f83c3648f77889d20123516230205619",
+  "subject-sha" : "sha256:9f0d99ebbc55c8fb47405428496f1dc6523e6c5918335c42d9b494dc371e73c8",
   "terms" : [
     {
       "canonical" : "Omega Point",
@@ -25,5 +25,5 @@
     "cosmology",
     "self-organization"
   ],
-  "updated-at" : "2026-06-20T21:18:08Z"
+  "updated-at" : "2026-10-04T10:38:32Z"
 }
