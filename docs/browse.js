@@ -4,16 +4,17 @@
      defer to it entirely so the two never fight over the selection. */
   if(window.webkit&&window.webkit.messageHandlers&&window.webkit.messageHandlers.gossamerBrowseAction)return;
   var docEl=document.documentElement;
-  /* Absolute path prefix up to and including the project-id segment, e.g.
-     "/project/<id>/" — see live.js for the shape. Used to build __me / comment /
-     deep-link URLs so they stay project-scoped regardless of the page path. */
+  /* Absolute path prefix up to and including the project-selecting segment —
+     "/project/<id>/" or "/share/<token>/"; see live.js for the shape. Used to build
+     __me / comment / deep-link URLs so they stay site-scoped regardless of the page
+     path. (A share-link reader's __me grants nothing, so the /app/* actions below
+     that read projectId() are never offered there.) */
   function siteBase(){
     var p;try{p=decodeURIComponent(location.pathname);}catch(_){p=location.pathname;}
-    var i=p.indexOf("/project/");
-    if(i<0)return null;
-    var head=p.slice(0,i+9),rest=p.slice(i+9),s=rest.indexOf("/");
-    if(s<0)return head;
-    return head+rest.slice(0,s+1);
+    var m=/^(.*?\/(?:project|share)\/)([^\/]*)(\/?)/.exec(p);
+    if(!m)return null;
+    if(!m[3])return m[1];
+    return m[1]+m[2]+"/";
   }
   function ensureStyle(){
     if(document.getElementById("__goss-browse-style"))return;
@@ -25,7 +26,8 @@
       ".__goss-menu{position:absolute;z-index:2147483647;box-sizing:border-box;min-width:160px;background:#fff;color:#111;border-radius:10px;padding:8px;box-shadow:0 6px 24px rgba(0,0,0,.25);font-family:-apple-system,system-ui,sans-serif;}"+
       ".__goss-menu button{display:block;width:100%;text-align:left;font:inherit;font-size:14px;padding:8px 10px;border-radius:7px;border:1px solid #ccc;background:#f6f6f8;color:#111;cursor:pointer;margin:0 0 6px;-webkit-appearance:none;}"+
       ".__goss-menu button:last-child{margin-bottom:0;}"+
-      ".__goss-menu .__goss-note{font-size:12px;color:#2a7;padding:2px 4px;}"+
+      ".__goss-menu .__goss-note{font-size:12px;color:#2a7;padding:2px 4px;white-space:pre-line;max-width:26em;}"+
+      ".__goss-menu .__goss-err{color:#b3261e;}"+
       /* Accept/Reject bar injected under a rendered pending edit-proposal (owner settle). */
       ".__goss-settle{display:flex;gap:8px;margin:8px 0 0;}"+
       ".__goss-settle-btn{font:inherit;font-size:13px;font-weight:600;padding:5px 12px;border-radius:7px;border:1px solid #ccc;background:#f6f6f8;color:#0a58ca;cursor:pointer;-webkit-appearance:none;}"+
@@ -60,6 +62,14 @@
       {method:"POST",credentials:"same-origin",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)});
   }
   function shortQuote(q){var f=(q||"").replace(/\s+/g," ").trim();return f.length>100?(f.slice(0,100)+"…"):f;}
+  /* Tell the web-client parent (this built site runs in its Browse iframe) to render — or roll
+     back — an optimistic chat bubble for a just-posted Browse turn, keyed by clientMessageId, so
+     the send never looks hung while a busy agent delays the SSE echo. app.js reconciles it against
+     the canonical messageAdded by that same cmid. Same-origin + guarded; a no-op when there is no
+     distinct parent (native WebView / a standalone tab). Mirrors app.js sendMessage. */
+  function notifyChat(kind,cmid,content){
+    try{if(window.parent&&window.parent!==window){window.parent.postMessage({source:"gossamer-browse",kind:kind,cmid:cmid,content:content},location.origin);}}catch(_){}
+  }
 
   /* ---- Selection menu (browser only) ----
      The native app returns above and drives these same actions from the edit-menu item
@@ -156,11 +166,14 @@
     /* Selection wasn't inside resolvable text — fall back to the section anchor. */
     return base+(cur&&cur.section?("#"+cur.section):"");
   }
-  function flashNote(text){
-    if(!menu)return;menu.innerHTML="";
-    var n=document.createElement("div");n.className="__goss-note";n.textContent=text;menu.appendChild(n);
-    setTimeout(clearUI,1200);
+  function flashNote(text,isError){
+    if(!menu){if(isError)window.alert(text);return;}menu.innerHTML="";
+    var n=document.createElement("div");n.className="__goss-note"+(isError?" __goss-err":"");n.textContent=text;menu.appendChild(n);
+    setTimeout(clearUI,isError?8000:1200);
   }
+  /* The server's refusals are a notice envelope, {notices:[{code,message}]}, not a bare {message}. */
+  function noticeOf(d){return d&&d.notices&&d.notices[0]?d.notices[0]:null;}
+  function noticeMessage(d){var n=noticeOf(d);return (n&&n.message)||(d&&d.message)||"";}
   function copyLink(){
     var url=deepLink();
     function done(){flashNote("Link copied");}
@@ -179,7 +192,7 @@
       body:JSON.stringify({file:cur.file,l0:cur.l0,l1:cur.l1,quote:cur.text,note:note})})
       .then(function(r){return r.json().then(function(d){return {ok:r.ok,d:d};});})
       .then(function(res){
-        if(!res.ok){flashNote((res.d&&res.d.message)||"Could not comment");return;}
+        if(!res.ok){flashNote(noticeMessage(res.d)||"Could not comment",true);return;}
         if(!swapSection(res.d.sectionId,res.d.sectionHtml)){window.__gossLiveSkip=(window.__gossLiveSkip||0);location.reload();}
         else clearUI();
       }).catch(function(){flashNote("Could not comment");});
@@ -196,27 +209,46 @@
     var hidden="The user selected this passage while reading in the browser and asked to discuss it"
       +(cur&&cur.file?(" (file "+cur.file+", lines "+cur.l0+"–"+cur.l1+")"):"")
       +":\n\n"+q+(note?("\n\nTheir note: "+note):"")+"\n\nRespond in the chat; do not edit anything.";
+    /* Echo the bubble into the chat pane at once (see notifyChat) so a busy agent can't make
+       the send look hung; the SSE echo dedupes it by clientMessageId. Roll it back on failure. */
+    var cmid="web-"+Date.now()+"-"+Math.floor(Math.random()*1e6);
+    notifyChat("optimistic",cmid,visible);
     flashNote("Sent to chat");
-    appPost("agent",{action:"postMessage",content:visible,hiddenContext:hidden})
+    appPost("agent",{action:"postMessage",content:visible,hiddenContext:hidden,clientMessageId:cmid})
       .then(function(r){if(!r.ok)throw new Error();clearUI();})
-      .catch(function(){flashNote("Couldn’t reach chat");});
+      .catch(function(){notifyChat("optimistic-fail",cmid,"");flashNote("Couldn’t reach chat");});
   }
 
   /* Replace: substitute the selection's text. Owner writes directly (/app/replace, in-place
      swap); a contributor's Replace is routed to the agent as an exact find/replace proposal
      the owner then settles. Split matches the native app + the access matrix. */
+  /* Owner-direct replace. A replacement the build would flag (an unknown directive, an unresolvable
+     link) is refused with what is wrong; ask again with the text they typed still in the box,
+     so it can be corrected rather than retyped. */
+  function sendReplace(repl,t){
+    appPost("replace",{file:t.file,l0:t.l0,l1:t.l1,quote:t.text,replacement:repl})
+      .then(function(r){return r.json().then(function(d){return {ok:r.ok,d:d};});})
+      .then(function(res){
+        if(!res.ok){
+          var n=noticeOf(res.d),msg=noticeMessage(res.d)||"Couldn’t replace";
+          if(n&&n.code==="build_issues"){
+            var again=window.prompt(msg+"\n\nReplace the selected text with:",repl);
+            if(again===null){clearUI();return;}
+            again=(again||"").trim();if(!again){clearUI();return;}
+            flashNote("Saving…");sendReplace(again,t);return;
+          }
+          flashNote(msg,true);return;
+        }
+        if(!swapSection(res.d.sectionId,res.d.sectionHtml))location.reload();else clearUI();
+      }).catch(function(){flashNote("Couldn’t replace",true);});
+  }
   function doReplace(){
     if(!cur||!cur.file||isNaN(cur.l0)||isNaN(cur.l1)){flashNote("Select body text first");return;}
     var repl=window.prompt("Replace the selected text with:");
     if(repl===null)return;repl=(repl||"").trim();if(!repl){return;}
     flashNote("Saving…");
     if(caps.role==="owner"||caps.role==="admin"){
-      appPost("replace",{file:cur.file,l0:cur.l0,l1:cur.l1,quote:cur.text,replacement:repl})
-        .then(function(r){return r.json().then(function(d){return {ok:r.ok,d:d};});})
-        .then(function(res){
-          if(!res.ok){flashNote((res.d&&res.d.message)||"Couldn’t replace");return;}
-          if(!swapSection(res.d.sectionId,res.d.sectionHtml))location.reload();else clearUI();
-        }).catch(function(){flashNote("Couldn’t replace");});
+      sendReplace(repl,{file:cur.file,l0:cur.l0,l1:cur.l1,text:cur.text});
     }else{
       var hidden="The user selected text in the browser and asked to replace it. In the file "
         +cur.file+", find EXACTLY this text and replace it, changing nothing else:\n\nFIND:\n"+cur.text

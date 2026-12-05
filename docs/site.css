@@ -1,6 +1,12 @@
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{--ink:#000;--paper:#faf8f5;--warm:#7a5210;--gold:#7a5210;--link:#b86d38;--dim:#8a7f6e;--accent:#2d4a3e;--line:#e0d8c8;--nav-gray:#8e8e93}
+:root{--ink:#000;--paper:#faf8f5;--warm:#7a5210;--gold:#7a5210;--link:#b86d38;--dim:#8a7f6e;--accent:#2d4a3e;--line:#e0d8c8;--nav-gray:#8e8e93;--h1-size:clamp(2rem,5vw,3.5rem)}
 html{font-size:19.55px;scroll-padding-top:5rem}
+/* Side safe areas. The app lets a page run under its control rail (the Duo's camera/clock strip) and,
+   with `viewport-fit=cover` in the head, reports that strip as env(safe-area-inset-left/right). The
+   body keeps its content clear of it; the sticky nav pulls back out by the same amount (negative
+   margin) and re-adds it as padding, so its bar and rule still run to the window edge. Zero in every
+   browser and on every device with no side inset. */
+body{padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
 body{background:var(--paper);color:var(--ink);font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;min-height:100vh;line-height:1.36}
 a{color:inherit;text-decoration:none}
 .page-body a,.prose a{color:var(--warm);text-decoration:none}
@@ -59,7 +65,7 @@ nav{display:flex;flex-direction:column;align-items:stretch;border-bottom:1px sol
    (→ Contents), search, Prev/Next reading arrows — the four icon buttons are the same
    on every page; only the leading title differs. `.site-nav` (class) overrides the
    generic `nav` element rule (which is flex-column and grey). */
-.site-nav{display:flex;flex-direction:row;align-items:center;gap:.75rem;padding:.35rem clamp(.75rem,3vw,2rem);position:sticky;top:0;z-index:100;background:var(--paper);border-bottom:1px solid rgba(0,0,0,.12)}
+.site-nav{display:flex;flex-direction:row;align-items:center;gap:.75rem;margin:0 calc(-1*env(safe-area-inset-right,0px)) 0 calc(-1*env(safe-area-inset-left,0px));padding:.6rem max(clamp(.75rem,3vw,2rem),env(safe-area-inset-right,0px)) .6rem max(clamp(.75rem,3vw,2rem),env(safe-area-inset-left,0px));position:sticky;top:0;z-index:100;background:var(--paper);border-bottom:1px solid rgba(0,0,0,.12)}
 .site-nav .nav-right{display:flex;align-items:center;gap:1.15rem;flex:0 0 auto}
 .site-nav .nav-home,.site-nav .nav-search-btn{display:flex;align-items:center;background:none;border:none;cursor:pointer;line-height:0;padding:.1rem .15rem;text-decoration:none;color:var(--nav-gray)}
 .site-nav .nav-home:hover,.site-nav .nav-search-btn:hover{opacity:.6}
@@ -102,7 +108,7 @@ nav{display:flex;flex-direction:column;align-items:stretch;border-bottom:1px sol
 .wrap{max-width:1200px;margin:0 auto;padding:0 3rem}
 .wrap--list{max-width:none;margin-left:2rem;margin-right:2rem}
 .wrap--full{max-width:none;margin-left:auto;margin-right:auto}
-h1{font-size:clamp(2rem,5vw,3.5rem);font-weight:300;line-height:1.1;margin-bottom:1.25rem}
+h1{font-size:var(--h1-size,clamp(2rem,5vw,3.5rem));font-weight:300;line-height:1.1;margin-bottom:1.25rem}
 h1 em,h2 em{font-style:italic;color:var(--accent)}
 h2{font-size:1.6rem;font-weight:300;margin-bottom:1rem}
 .mono{font-family:'DM Mono',monospace}
@@ -130,7 +136,7 @@ h2{font-size:1.6rem;font-weight:300;margin-bottom:1rem}
 @media(max-width:640px){
   html{font-size:15px}
   body{font-family:'Inter',system-ui,sans-serif;line-height:1.6}
-  h1{font-size:clamp(1.6rem,8vw,2.4rem)}
+  :root{--h1-size:clamp(1.6rem,8vw,2.4rem)}
   h2{font-size:1.35rem}
   .nav-row,.wrap{padding-left:.75rem;padding-right:1.5rem}
   .wrap--list{margin-left:1.5rem;margin-right:1.5rem}
@@ -244,7 +250,10 @@ a.bib-ref:hover{color:var(--accent)}
    rounded corners; `user-select` off so clicking an arrow/row doesn't start a text selection. */
 .toc-chapter,.toc-section-head,.toc-section-line{display:grid;grid-template-columns:var(--toc-gutter-w) var(--toc-status-w,0) minmax(0,1fr);align-items:stretch;border-radius:5px;overflow:hidden;-webkit-user-select:none;user-select:none}
 .toc-section{line-height:1.5}
-.toc-num{display:inline-block;min-width:3ch;font-family:'DM Mono',monospace;font-size:.8rem;color:var(--warm)}
+/* flex-shrink:0 + nowrap: the number is a flex sibling of the title, so without this a long
+   number (e.g. "1.1.5", wider than the 3ch floor) gets squeezed below its text width when the
+   title wraps, and its digits overflow the shrunk box onto the title's left edge. */
+.toc-num{display:inline-block;flex-shrink:0;white-space:nowrap;min-width:3ch;font-family:'DM Mono',monospace;font-size:.8rem;color:var(--warm)}
 .toc-section-name{font-weight:600;color:var(--ink)}
 .toc-chapter-title{color:var(--link)}
 /* Column 1 — the tree-control band (the darker grey). Holds the caret on collapsible sections,
@@ -308,6 +317,9 @@ a.bib-ref:hover{color:var(--accent)}
 .ov-title{font-size:1.15rem;line-height:1.3}
 .ov-num{font-family:'DM Mono',monospace;font-size:.8rem;color:var(--warm);margin-right:.15rem}
 .ov-argument{font-size:.9rem;line-height:1.45;color:var(--ink);margin-top:.2rem;font-style:italic}
+.ov-argument code{font-family:'DM Mono',monospace;font-size:.76em;font-weight:300;font-style:normal}
+/* A build issue drawn at the spot it occurred (same text as the Builder's issue list). */
+.build-error{color:#b3261e;font-family:'DM Mono',monospace;font-size:.78em;font-style:normal;font-weight:400;background:none;border:0;padding:0}
 .toc-unresolved{color:var(--dim)}
 /* Anchor scroll offset for ref targets linked from glossary/bibliography */
 .ref-entry[id]{scroll-margin-top:5rem}
@@ -349,6 +361,13 @@ a.bib-ref:hover{color:var(--accent)}
 .ref-heading{margin-top:1.5rem}
 .ref-list{margin-top:1rem}
 .ref-entry{margin-bottom:.6rem;font-size:.95rem}
+/* Title page (the toc's first element): laid out as the PDF / Word / Pages title page is. No heading; the first line is as large as a
+   chapter title (h1) and every later line 0.8 of that; all centred, with equal gaps above, between and below, so one line sits in the
+   middle and two at a third and two thirds of the way down. The 0.8 is `AssembledChapter.titlePageLineScale`. */
+.title-page{display:flex;flex-direction:column;justify-content:space-evenly;text-align:center;min-height:calc(100vh - 8rem)}
+.title-page .subject-section,.title-page .prose{display:contents}
+.title-page .prose>p{margin:0;font-size:calc(var(--h1-size,clamp(2rem,5vw,3.5rem))*.8);line-height:1.2}
+.title-page>.subject-section:first-of-type .prose>p:first-child{font-size:var(--h1-size,clamp(2rem,5vw,3.5rem));font-weight:300;line-height:1.1}
 /* Chapter page */
 .subject-header{padding:1.5rem 0}
 .premise{font-size:1.15rem;font-style:italic;margin-top:1.2rem;line-height:1.5}
@@ -450,6 +469,15 @@ a.header-nav-num:hover{color:var(--ink)}
 .page-body p{font-size:1.1rem;line-height:1.8;margin-bottom:1.2rem}
 .page-body h2{font-size:1.4rem;font-weight:400;color:var(--accent);margin:2.5rem 0 .8rem}
 .page-body h3,.prose h3,.subject-section h3{font-family:'DM Mono',monospace;font-size:1.1rem;letter-spacing:.06em;text-transform:none;color:var(--ink);font-weight:400;margin:3rem 0 .8rem}
+/* `##` headings inside chapter prose render as <h2> within `.prose`. Unlike `.page-body h2`
+   above and the in-prose `h3` rule, the generic `h2` (margin-bottom only) gives them no top
+   space, so they butt against the preceding paragraph — give them a top gap matching the
+   space under a @section header (.section-heading margin-bottom:1.5rem). Scoped to `.prose` so
+   it never touches `.section-heading` (the @section <h2>, a direct child of `.subject-section`,
+   outside `.prose`). padding-top (not margin-top alone) survives margin-collapse against the
+   preceding <p>; the :first-child guard clears the doubled gap under the section divider. */
+.prose h2{padding-top:1rem;margin-top:1.5rem}
+.prose h2:first-child{padding-top:0;margin-top:0}
 .page-body ul{margin-left:1.5rem;margin-bottom:1.2rem}
 .page-body li{font-size:1.05rem;line-height:1.7;margin-bottom:.4rem}
 /* Trails page: compact lists */
@@ -571,6 +599,11 @@ details.category-group[open] .cat-toggle-icon::before{content:'▾\00a0'}
   border-radius:2px;
   padding:0 .15em;
 }
+.pending-edit-inline{display:inline;margin:0;padding:0;background:none;border:0}
+/* A paragraph that carries a pending edit or a build issue gets ONE box around the whole paragraph
+   (not a box per wrapped line); its own background shows through, so it reads as part of the text. */
+p:has(.pending-edit-inline),li:has(.pending-edit-inline),.ov-argument:has(.pending-edit-inline){border:2px solid #d0a000;border-radius:6px;padding:.35em .6em}
+p:has(.build-error),li:has(.build-error),.ov-argument:has(.build-error){border:2px solid #b3261e;border-radius:6px;padding:.35em .6em}
 .pending-edit p:last-child,
 .pending-edit ul:last-child,
 .pending-edit ol:last-child{margin-bottom:0}
@@ -608,4 +641,4 @@ details.category-group[open] .cat-toggle-icon::before{content:'▾\00a0'}
   box-shadow:0 2px 10px rgba(0,0,0,.3);
 }
 
-body{overflow-x:clip}.subject-header.cat-colored{margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);padding-left:calc(50vw - 50%);padding-right:calc(50vw - 50%);background:var(--cat-bg)}.toc-chapter.toc-hue>.toc-row-body,.toc-section-head.toc-hue>.toc-row-body,.toc-section-line.toc-hue>.toc-row-body{background:var(--toc-hue)}
+body{overflow-x:clip}body{--bleed-skew:calc((env(safe-area-inset-left,0px) - env(safe-area-inset-right,0px)) / 2)}.subject-header.cat-colored{margin-left:calc(50% - 50vw - var(--bleed-skew));margin-right:calc(50% - 50vw + var(--bleed-skew));padding-left:calc(50vw - 50% + var(--bleed-skew));padding-right:calc(50vw - 50% - var(--bleed-skew));background:var(--cat-bg)}.toc-chapter.toc-hue>.toc-row-body,.toc-section-head.toc-hue>.toc-row-body,.toc-section-line.toc-hue>.toc-row-body{background:var(--toc-hue)}

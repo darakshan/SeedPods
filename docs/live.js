@@ -3,24 +3,18 @@
   var base=null,es=null;
   var SHARED={"site.css":1,"nav.js":1,"pods.js":1,"live.js":1,"browse.js":1,
               "search-index.json":1,"logo.svg":1};
-  /* Absolute path prefix up to and including the project-id segment, e.g.
-     "/project/<id>/". The project rides the URL path now, so every page is
-     served one level under it; strip that prefix to recover the bare page name
-     (e.g. "chapter-1.html") the build-change list uses, and to build the
-     project-scoped "__live" stream URL.
-     The legacy `/site/<page>` scheme retired with the client floor raise to 26 —
-     `/project/<id>/` is the only serving prefix. */
+  /* Absolute path prefix up to and including the project-selecting segment:
+     "/project/<id>/" for members and public visitors, "/share/<token>/" for a
+     share link. Every page is served one level under it; strip that prefix to
+     recover the bare page name (e.g. "chapter-1.html") the build-change list
+     uses, and to build the site-scoped "__live" stream URL.
+     The legacy `/site/<page>` scheme retired with the client floor raise to 26. */
   function siteBase(){
     var p;try{p=decodeURIComponent(location.pathname);}catch(_){p=location.pathname;}
-    var i=p.indexOf("/project/");
-    if(i>=0){
-      var head=p.slice(0,i+9);       /* ".../project/" */
-      var rest=p.slice(i+9);         /* "<id>/chapter-1.html" */
-      var s=rest.indexOf("/");
-      if(s<0)return head;            /* no id segment (shouldn't happen) */
-      return head+rest.slice(0,s+1); /* ".../project/<id>/" */
-    }
-    return null;
+    var m=/^(.*?\/(?:project|share)\/)([^\/]*)(\/?)/.exec(p);
+    if(!m)return null;
+    if(!m[3])return m[1];            /* no id segment (shouldn't happen) */
+    return m[1]+m[2]+"/";            /* ".../project/<id>/" or ".../share/<token>/" */
   }
   function myPage(){
     var b=siteBase();

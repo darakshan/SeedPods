@@ -669,8 +669,8 @@
     // listener. `pointerdown` calls setPointerCapture(svgEl), so the browser
     // retargets the follow-up mouse `click`/`dblclick` to the capture element
     // (the SVG), and a wrap-level `click` never fires on desktop (macOS). Touch
-    // synthesises `click` on the finger's target, which is why the old path
-    // worked on iOS only. pointerup always fires on the capturing SVG on both
+    // synthesises `click` on the finger's target, so a click listener would work
+    // on iOS only. pointerup always fires on the capturing SVG on both
     // platforms, so we disambiguate single (menu) vs double (open) here.
     var tapTimer = null, tapId = null;
     function handleTap(id, cx, cy) {
