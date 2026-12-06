@@ -1,40 +1,4 @@
 {
-  "experimental_colors" : true,
-  "list_menu" : [
-    {
-      "link" : "trails",
-      "name" : "Trails"
-    },
-    {
-      "link" : "list",
-      "name" : "Index"
-    },
-    {
-      "link" : "bibliography",
-      "name" : "Bibliography"
-    },
-    {
-      "link" : "footnotes",
-      "name" : "Footnotes"
-    },
-    {
-      "link" : "glossary",
-      "name" : "Glossary"
-    },
-    {
-      "link" : "map",
-      "name" : "Map"
-    },
-    {
-      "link" : "errors",
-      "name" : "Errors"
-    },
-    {
-      "link" : "more",
-      "name" : "More"
-    }
-  ],
-  "min_related_in_degree" : 2,
   "sections" : [
     {
       "displayName" : "Argument",
