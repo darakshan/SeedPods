@@ -36,6 +36,8 @@
     var g=d.gen;if(typeof g!=="number")return;
     if(base===null){base=g;return;}
     if(g===base)return;
+    /* The Browse editor shows this chapter and refreshes it itself; a reload would take it from under the reader. */
+    if(window.__gossNoLiveReload){base=g;return;}
     if(d.full===true){location.reload();return;}
     if(Object.prototype.toString.call(d.changed)==="[object Array]"){
       if(relevant(d.changed)){

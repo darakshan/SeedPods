@@ -60,14 +60,14 @@ nav{display:flex;flex-direction:column;align-items:stretch;border-bottom:1px sol
 .nav-search-input:focus{outline:none;border-color:#000;box-shadow:0 0 0 2px rgba(0,0,0,.12)}
 .nav-search-results{position:absolute;top:calc(100% + .3rem);left:50%;transform:translateX(-50%);width:min(30rem,92vw);max-height:min(70vh,28rem);overflow-y:auto;background:var(--paper);border:1px solid var(--line);box-shadow:0 .5rem 1.5rem rgba(0,0,0,.22);z-index:130;padding:.4rem 0;text-align:left}
 .nav-search-results[hidden]{display:none}
-/* ---- Unified nav bar: `🏠 🔎   Project Title   ◀ ▶` on every page ----------------
-   Leading: the project title, which ellipsizes when too wide. Right group: home
-   (→ Contents), search, Prev/Next reading arrows — the four icon buttons are the same
-   on every page; only the leading title differs. `.site-nav` (class) overrides the
+/* ---- Unified nav bar: `🏠  Project Title   🔎 ◀ ▶` on every page ----------------
+   Leading: home (→ Contents), then the project title, which ellipsizes when too wide.
+   Right group: search, Prev/Next reading arrows — the four icon buttons are the same
+   on every page; only the title differs. `.site-nav` (class) overrides the
    generic `nav` element rule (which is flex-column and grey). */
 .site-nav{display:flex;flex-direction:row;align-items:center;gap:.75rem;margin:0 calc(-1*env(safe-area-inset-right,0px)) 0 calc(-1*env(safe-area-inset-left,0px));padding:.6rem max(clamp(.75rem,3vw,2rem),env(safe-area-inset-right,0px)) .6rem max(clamp(.75rem,3vw,2rem),env(safe-area-inset-left,0px));position:sticky;top:0;z-index:100;background:var(--paper);border-bottom:1px solid rgba(0,0,0,.12)}
 .site-nav .nav-right{display:flex;align-items:center;gap:1.15rem;flex:0 0 auto}
-.site-nav .nav-home,.site-nav .nav-search-btn{display:flex;align-items:center;background:none;border:none;cursor:pointer;line-height:0;padding:.1rem .15rem;text-decoration:none;color:var(--nav-gray)}
+.site-nav .nav-home,.site-nav .nav-search-btn{flex:0 0 auto;display:flex;align-items:center;background:none;border:none;cursor:pointer;line-height:0;padding:.1rem .15rem;text-decoration:none;color:var(--nav-gray)}
 .site-nav .nav-home:hover,.site-nav .nav-search-btn:hover{opacity:.6}
 .site-nav .nav-ico{display:block;width:1.296rem;height:1.296rem}
 .site-nav .nav-title{flex:1 1 auto;min-width:0;text-align:left;font-family:'Inter',system-ui,sans-serif;font-weight:400;font-size:.984rem;letter-spacing:.09em;text-transform:uppercase;color:var(--nav-gray);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -115,7 +115,9 @@ h2{font-size:1.6rem;font-weight:300;margin-bottom:1rem}
 .small{font-size:.65rem;letter-spacing:.15em;text-transform:uppercase}
 .warm{color:var(--warm)}
 .dim{color:var(--dim)}
-.prose{font-size:1.1rem;line-height:1.7}
+/* flow-root: a block of text encloses the floated @image figures in it. Without it, figures at the end of a
+   section hang below the page box, and the last one can fall outside what a viewer shows. */
+.prose{font-size:1.1rem;line-height:1.7;display:flow-root}
 .prose p+p{margin-top:1.3rem}
 .prose hr,.page-body hr{border:none;border-top:1px solid var(--line);margin:1.2rem 0;padding:0;display:block;overflow:hidden;clear:both}
 .prose hr+*,.page-body hr+*{margin-top:0!important}
@@ -123,9 +125,14 @@ h2{font-size:1.6rem;font-weight:300;margin-bottom:1rem}
 .prose ul li{margin-bottom:.4rem}
 .prose em{font-style:italic}
 .page-body code,.prose code{font-family:'DM Mono',monospace;font-size:.88em}
-.page-body pre,.prose pre{font-family:'DM Mono',monospace;font-size:.85rem;line-height:1.5}
+.page-body pre,.prose pre{font-family:'DM Mono',monospace;font-size:.85rem;line-height:1.5;margin:1.2rem 0}
 .directive-image{width:50%;margin:1.25rem 1.25rem 1rem 0}
 .directive-image--left{float:left;clear:left}
+/* An @image floats beside the plain paragraphs after it, and only those: any other block (an @exercise or @warn box, a
+   heading, a list, a quote, code, a table, an open proposal, the editor's block wrappers) starts below it. `clear` is
+   ignored by inline children, so only blocks are affected. Covers the built page and the chapter editor, whose
+   sections are `.prose` too. */
+.prose>:not(p):not(.directive-image),.page-body>:not(p):not(.directive-image){clear:both}
 .directive-image img{width:100%;height:auto;display:block;vertical-align:top}
 .directive-image figcaption{font-size:.9rem;line-height:1.4;margin-top:.5rem;color:var(--dim);text-align:center}
 .directive-image figcaption cite{font-style:normal;font-family:'DM Mono',monospace;font-size:.8em}
@@ -237,14 +244,26 @@ a.bib-ref:hover{color:var(--accent)}
 .img-backref{font-family:'DM Mono',monospace;font-size:.68rem;color:var(--warm);white-space:nowrap;margin-right:.35em}
 .img-backref:hover{color:var(--accent)}
 /* Table of contents (@toc) — nested numbered list */
-.toc-root{font-size:.98rem;--toc-gutter-w:1.8rem;--toc-gutter-bg:rgba(0,0,0,.085);--toc-status-bg:rgba(0,0,0,.04)}
+.toc-root{font-size:.98rem;--toc-gutter-w:1.8rem;--toc-gutter-bg:rgba(0,0,0,.06);--toc-status-bg:rgba(0,0,0,.04);--toc-rule:#cdc1aa}
 .toc-list{list-style:none;margin:0;padding:0}
+/* The contents sits centred on the page, as wide as its widest row (the longest title, at its
+   depth), never wider than the page. The view buttons above it centre with it. */
+.toc-root{width:fit-content;max-width:100%;margin-left:auto;margin-right:auto}
+.toc-root .toc-header{justify-content:center}
+/* The page's list spacing (.page-body li) is for prose lists; contents rows sit flush, divided by
+   the hairline below, so the gap under a chapter matches the (absent) gap under a section head. */
+.page-body .toc-root li{margin-bottom:0}
+/* A hairline under every row, drawn over the row's own bottom edge so rows keep their spacing. A shade
+   darker than the page's other rules (`--toc-rule`, not `--line`), so the rows read apart over their tints. */
+.toc-chapter,.toc-section-head,.toc-section-line{position:relative}
+.toc-chapter::after,.toc-section-head::after,.toc-section-line::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--toc-rule);pointer-events:none}
 /* Each TOC row is a real three-column grid: [tree control] [chapter status] [number + title].
    The first two are fixed-width bands in distinct greys (`--toc-gutter-bg`, `--toc-status-bg`);
    only the third carries the row's assigned toc hue — painted on `.toc-row-body`, so the colour
    no longer leaks under the control columns. The status column is optional: its track is
-   zero-wide (`var(--toc-status-w,0)`) until the app reveals it by setting `--toc-status-w` on
-   :root (owner browsing in the app); in every browser it stays collapsed, no `:has()` needed.
+   zero-wide (`var(--toc-status-w,0)`) unless something sets `--toc-status-w` on :root. Nothing
+   does now: the app's checkout column became the Contents editor's lock and row menu
+   (sidecar/web/ui/toc/toc-editor.js), so it stays collapsed everywhere.
    Depth indent rides on the third column's left padding (set inline, by depth) so the two fixed
    columns stay aligned at every depth. `overflow:hidden` clips the cell backgrounds to the row's
    rounded corners; `user-select` off so clicking an arrow/row doesn't start a text selection. */
@@ -260,12 +279,11 @@ a.bib-ref:hover{color:var(--accent)}
    empty elsewhere; a grid cell stretched to the full row height so it reads as one column. */
 .toc-gutter{display:flex;align-items:center;justify-content:center;background:var(--toc-gutter-bg);border:none;padding:0;color:inherit;font:inherit}
 .toc-gutter-toggle{cursor:pointer}
-.toc-gutter-toggle:hover{background:rgba(0,0,0,.13)}
+.toc-gutter-toggle:hover{background:rgba(0,0,0,.1)}
 .toc-gutter-toggle:hover .toc-arrow{color:var(--warm)}
 /* Column 2 — the optional chapter-status band (the lighter grey). Present on every row for a
-   clean column; the app fills the glyph on checkable chapters (PodBrowserView.checkoutColumnJS)
-   and leaves it empty elsewhere. The grid track collapses it to zero width until the app sets
-   `--toc-status-w`, so `overflow:hidden` here keeps any stray content clipped while collapsed. */
+   clean column, and collapsed to zero width while `--toc-status-w` is unset (see above), so
+   `overflow:hidden` here keeps any stray content clipped. */
 .toc-status{display:flex;align-items:center;justify-content:center;background:var(--toc-status-bg);min-width:0;overflow:hidden;font-size:.95em;line-height:1;color:inherit}
 /* Back-compat shim (remove once the grid-aware app has shipped everywhere). A pre-grid app
    build injects its own `.goss-checkout-cell` before `.toc-row-body`; as a 4th grid child that
@@ -289,7 +307,16 @@ a.bib-ref:hover{color:var(--accent)}
 /* Contents header row: the By chapter/By slug toggle and Expand/Collapse controls share one line. */
 .toc-header{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;margin:0 0 .7rem}
 .toc-header .sort-toggle,.toc-header .toc-controls{margin-bottom:0}
-.toc-ctl-btn{font-family:'DM Mono',monospace;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);background:none;border:1px solid var(--line);border-radius:3px;padding:.2rem .5rem;cursor:pointer}
+/* Each pair of buttons (By chapter/By slug, Expand/Collapse) is one joined control, so the row fits
+   the narrowest supported phone (375px) without wrapping. */
+.toc-header{gap:.75rem}
+.toc-header .sort-toggle,.toc-header .toc-controls{gap:0;flex-wrap:nowrap}
+.toc-header .sort-label{margin-right:.4rem}
+.toc-header .sort-btn,.toc-header .toc-ctl-btn{white-space:nowrap;position:relative}
+.toc-header .sort-btn:hover,.toc-header .toc-ctl-btn:hover,.toc-header .sort-btn-active{z-index:1}
+.toc-header .sort-btn+.sort-btn,.toc-header .toc-ctl-btn+.toc-ctl-btn{margin-left:-1px;border-top-left-radius:0;border-bottom-left-radius:0}
+.toc-header .sort-btn:has(+.sort-btn),.toc-header .toc-ctl-btn:has(+.toc-ctl-btn){border-top-right-radius:0;border-bottom-right-radius:0}
+.toc-ctl-btn{font-family:'DM Mono',monospace;font-size:.68rem;letter-spacing:.06em;color:var(--dim);background:none;border:1px solid var(--line);border-radius:3px;padding:.2rem .5rem;cursor:pointer}
 .toc-ctl-btn:hover{color:var(--warm);border-color:var(--warm)}
 /* The caret itself: a larger glyph, centred in the arrow column, that rotates when collapsed. */
 .toc-arrow{display:inline-block;color:var(--dim);font-size:1.4rem;line-height:1;transition:transform .15s}
@@ -465,7 +492,7 @@ a.header-nav-num:hover{color:var(--ink)}
 .seed-status{font-family:'DM Mono',monospace;font-size:.7em;letter-spacing:.1em;text-transform:uppercase;color:var(--warm);opacity:.9}
 .seed-byline-unit{white-space:nowrap}
 /* About pages */
-.page-body{padding:1.5rem 0}
+.page-body{padding:1.5rem 0;display:flow-root}
 .page-body p{font-size:1.1rem;line-height:1.8;margin-bottom:1.2rem}
 .page-body h2{font-size:1.4rem;font-weight:400;color:var(--accent);margin:2.5rem 0 .8rem}
 .page-body h3,.prose h3,.subject-section h3{font-family:'DM Mono',monospace;font-size:1.1rem;letter-spacing:.06em;text-transform:none;color:var(--ink);font-weight:400;margin:3rem 0 .8rem}
@@ -579,11 +606,12 @@ details.category-group[open] .cat-toggle-icon::before{content:'▾\00a0'}
 /* Pending edit blocks: rendered when a file has an @edit-proposal(...) markup
    that hasn't been accepted or rejected yet. Word-level diff: removed text gets
    strikethrough red, added text gets green highlight. Container has a subtle
-   warm tint and a left border so it reads as "pending state" without
+   warm tint (a wash over the page's own paper, not a colour of its own, which read as a
+   whiter patch on the warm page) and a left border so it reads as "pending state" without
    dominating the page. */
 .pending-edit{
   border-left:3px solid #d0a000;
-  background:#fffefa;
+  background:rgba(208,160,0,.06);
   padding:.4rem .6rem;
   margin:.5rem 0;
   border-radius:4px;
