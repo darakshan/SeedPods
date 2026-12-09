@@ -1,62 +1,61 @@
 {
-  "sections" : [
+  "sections": [
     {
-      "displayName" : "Argument",
-      "max" : 150,
-      "min" : 30,
-      "name" : "argument",
-      "optional" : true,
-      "orderSpecific" : true
+      "displayName": "Argument",
+      "max": 150,
+      "min": 30,
+      "name": "argument",
+      "optional": true,
+      "orderSpecific": true
     },
     {
-      "displayName" : "Proto",
-      "name" : "proto",
-      "optional" : true,
-      "orderSpecific" : true
+      "displayName": "Proto",
+      "name": "proto",
+      "optional": true,
+      "orderSpecific": true
     },
     {
-      "displayName" : "Surface",
-      "max" : 700,
-      "min" : 400,
-      "name" : "surface",
-      "optional" : true,
-      "orderSpecific" : true
+      "displayName": "Surface",
+      "max": 700,
+      "min": 400,
+      "name": "surface",
+      "optional": true,
+      "orderSpecific": true
     },
     {
-      "displayName" : "Depth",
-      "max" : 600,
-      "min" : 300,
-      "name" : "depth",
-      "optional" : true,
-      "orderSpecific" : true
+      "displayName": "Depth",
+      "max": 600,
+      "min": 300,
+      "name": "depth",
+      "optional": true,
+      "orderSpecific": true
     },
     {
-      "displayName" : "Provenance",
-      "name" : "provenance",
-      "optional" : true,
-      "orderSpecific" : true
+      "displayName": "Provenance",
+      "name": "provenance",
+      "optional": true,
+      "orderSpecific": true
     },
     {
-      "displayName" : "Script",
-      "name" : "script",
-      "optional" : true,
-      "orderSpecific" : true
+      "displayName": "Script",
+      "name": "script",
+      "optional": true,
+      "orderSpecific": true
     },
     {
-      "displayName" : "Images",
-      "name" : "images",
-      "optional" : true,
-      "orderSpecific" : true
+      "displayName": "Images",
+      "name": "images",
+      "optional": true,
+      "orderSpecific": true
     },
     {
-      "displayName" : "Transition",
-      "name" : "transition",
-      "optional" : true,
-      "orderSpecific" : true
+      "displayName": "Transition",
+      "name": "transition",
+      "optional": true,
+      "orderSpecific": true
     }
   ],
-  "site" : "docs",
-  "status" : [
+  "status": [
     "draft1",
     "rough",
     "partial",
